@@ -19,12 +19,14 @@ Once it opens, copy the link for your preferred style from below and paste it in
 
 PCSX2 will download all the available cover art for your games from this repo.
 
-### 2D
-
+```text
 https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMUReady/2D/${serial}.jpg
+```
 
 ### 3D
 
+```text
 https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMUReady/3D/${serial}.jpg
+```
 
 Missing some cover art? See below for how you can contribute!

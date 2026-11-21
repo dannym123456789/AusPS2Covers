@@ -1,6 +1,6 @@
-# The All Mighty Games List!
+# The Almighty Games List!
 
-Despite the name, the games list is not a definitive list of games released only in Australia. So, if you have a copy of a game that's not on the list, feel free to add it!
+Despite the heading, the games list is not a definitive list of games released only in Australia. So, if you have a copy of a game that's not on the list, feel free to add it!
 
 The best way to edit the games list is to download it and open it in whichever spreadsheet editor you prefer. Just make sure you upload it as a CSV when you're finished.
 

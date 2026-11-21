@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMURe
 ### 3D
 
 ```text
-https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMUReady/3D/${serial}.jpg
+https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMUReady/3D/${serial}.png
 ```
 
 Missing some cover art? See below for how you can contribute!

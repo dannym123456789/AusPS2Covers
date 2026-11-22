@@ -19,6 +19,8 @@ Once it opens, copy the link for your preferred style from below and paste it in
 
 PCSX2 will download all the available cover art for your games from this repo.
 
+### 2D
+
 ```text
 https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMUReady/2D/${serial}.jpg
 ```
@@ -30,3 +32,11 @@ https://raw.githubusercontent.com/dannym123456789/AusPS2Covers/main/Covers/EMURe
 ```
 
 Missing some cover art? See below for how you can contribute!
+
+## Contributing Your Cover Art
+
+This is the pièce de résistance of this project. If no one contributes, then this project is dead in the water. But my dream for this project is to have the high-quality covers we deserve while still keeping it easy for anyone to get involved.
+
+This is where the contribution levels come in. No, they're not money tiers like Patreon or GoFundMe. They're simply a set of guidelines ranging from the easiest tasks to the hardest. Many hands make light work, as they say.
+
+### Level 1

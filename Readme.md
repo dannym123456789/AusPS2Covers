@@ -17,7 +17,7 @@ In PCSX2, go to the top menu and click **Tools**, then **Cover Art Downloader**.
 
 Once it opens, copy the link for your preferred style from below and paste it into the text box provided in the Cover Art Downloader.
 
-If you have games from other countries that you've *legally acquired as imports*, you can also add the URL from the Xlenore/PS2-Covers project on the second line of the same text box.
+If you have games from other countries that are *legally acquired imports*, you can also add the URL from the Xlenore/PS2-Covers project on the second line of the same text box.
 
 Once you've added your links, click **Start**.
 

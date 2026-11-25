@@ -59,7 +59,22 @@ This is the most basic thing you need to do. It's how GitHub works!
 
 Pull requests will be responded to at a minimum of once a month.
 
+### Level 1 - Raw Scans
 
+This is uploading the original scan of the cover art, and it's the essential first step.
 
+Why is it required? Because this is a community project where everyone should be able to jump in and contribute. Maybe you just want to upload a scan and leave the rest to someone else. That's awesome, and thanks for helping!
+
+See the README before scanning and uploading:
+
+`Covers/Scans/RawScans/README.md`
+
+### Level 2 - Cleaned and Cropped (C&C)
+
+If you know your way around Photoshop, you're up! Use the provided templates to crop a scan and edit to your heart's content. You can even remake an existing C&C if you think you can do a better job!
+
+See the README before getting started:
+
+`Covers/Scans/Cropped&Cleaned/README.md`
 
 

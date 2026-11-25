@@ -73,6 +73,8 @@ See the README before scanning and uploading:
 
 If you know your way around Photoshop, you're up! Use the provided templates to crop a scan and edit to your heart's content. You can even remake an existing C&C if you think you can do a better job!
 
+Just like Level 1, this step is required before any artwork can move on to Levels 3 and 4.
+
 See the README before getting started:
 
 `Covers/Scans/Cropped&Cleaned/README.md`

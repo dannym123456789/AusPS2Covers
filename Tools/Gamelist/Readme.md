@@ -24,8 +24,17 @@ To this:
 | ---- | ------- | --------- | ------------------- | -- | -- |
 | Sonic Unleashed | SLES-55380 | Yes | Yes | Yes | Yes |
 
+## What if I have a Special Edition?
+
+Great! Add it in the exact same way by finding the game in the list with Ctrl+F and marking whatever you've uploaded as `Yes`.
+
+You may notice that the game ID on the spine of the cover is slightly different. It may include a `-P`, `/P`, or just `P`. Some special editions may not have an additional letter at all.
+When adding a special edition, you must use the game ID with `-P` for Platinum editions or `-S` for other special editions at the end of the game ID, including when adding new entries.
+
 ## Remember!
 
 - Do not upload only a 2D or 3D cover and mark it as "Yes". All 2D and 3D covers must have both a raw scan and a cleaned and cropped version uploaded first. Otherwise, your pull request will be refused.
 
 - Never update an entry without uploading its accompanying files, unless you're simply fixing a missing entry.
+
+- Never overwrite or use a special edition of a game in place of the original.

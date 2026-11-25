@@ -15,13 +15,13 @@ Let's start with this, as I'm sure you're all looking to use this repo, not just
 
 In PCSX2, go to the top menu and click **Tools**, then **Cover Art Downloader**.
 
-Once it opens, copy the link for your preferred style from below and paste it into the text box provided in the Cover Art Downloader.
+Once it opens, copy the link for your preferred style of art from below and paste it into the text box provided in the Cover Art Downloader.
 
 If you have games from other countries that are *legally acquired imports*, you can also add the URL from the Xlenore/PS2-Covers project on the second line of the same text box.
 
 Once you've added your links, click **Start**.
 
-PCSX2 will download all available cover art for your games from this repo. * and all the art for your legally acquired imports if you added the second link*
+PCSX2 will download all available cover art for your games from this repo. *and all the art form your legally acquired imports if you added the second link*
 
 
 ### 2D

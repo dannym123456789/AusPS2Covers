@@ -39,6 +39,8 @@ This is the pièce de résistance of this project. If no one contributes, then t
 
 This is where the contribution levels come in. No, they're not money tiers like Patreon or GoFundMe. They're simply a set of guidelines ranging from the easiest tasks to the hardest. Many hands make light work, as they say.
 
+*Quick note before we get started: If you have Platinum cover art or other special editions, you're welcome to add those to the repo too. Just make sure to read the Games List README before submitting your pull request.*
+
 ### Level 0 - Fork the Repo
 
 This is the most basic thing you need to do. It's how GitHub works!

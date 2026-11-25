@@ -13,6 +13,7 @@ This is the least technical level. All you need is a copy of the game you want t
 * Start by checking the games list to see if a scan has already been uploaded.
 * Take your game cover out of the case.
 * Scan the entire cover, including the front, back and spine, on a flatbed scanner at 600 DPI using A4 size and a high-quality scanner.
+* Save it named with the games Game id found in the spine of the game *if it's a special edition or platinum edition pop a '-S' or '-P' at the end*
 * Upload it using the upload script provided in the Tools folder (there's a README in there too).
 * If you're finished here, open the `GamesList.csv` spreadsheet and mark the Raw Scans entry for your game as `Yes`.
 
@@ -22,3 +23,4 @@ This is the least technical level. All you need is a copy of the game you want t
 * Banding or scan lines in the scan.
 * Scans below 600 DPI.
 * Photos or automatic document feeder (ADF) scans.
+* uploading over a regular edition with a special or platinum edition

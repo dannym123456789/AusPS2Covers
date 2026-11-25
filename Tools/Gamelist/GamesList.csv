@@ -5,6 +5,7 @@
 .hack//Quarantine: Part 4,SLES-52468,No,No,No,No
 007: From Russia With Love,SLES-53553,No,No,No,No
 007: Quantum of Solace,SLES-55345,No,No,No,No
+007: Quantum of Solace (Platinum),SLES-55345-P,No,No,No,No
 10 Pin: Champions Alley,SLES-53150,No,No,No,No
 10.000 Bullets,SLES-53481,No,No,No,No
 18 Wheeler: American Pro Trucker,SLES-50214,No,No,No,No
@@ -13,10 +14,12 @@
 2002 FIFA World Cup,SLES-50796,No,No,No,No
 21 Card Games,SLES-53357,No,No,No,No
 24: The Game,SCES-53358,No,No,No,No
+24: The Game (Platinum),SCES-53358-P,No,No,No,No
 25 To Life,SLES-53199,No,No,No,No
 4x4 Evo,SLES-50194,No,No,No,No
 4x4 Evo 2,SLES-51199,No,No,No,No
 50 Cent: Bulletproof,SLES-53734,No,No,No,No
+50 Cent: Bulletproof (Platinum),SLES-53734-P,No,No,No,No
 7 Blades,SLES-50109,No,No,No,No
 7 Wonders of the Ancient World,SLES-55069,No,No,No,No
 AC/DC Live: Rock Band,SLES-55457,No,No,No,No
@@ -89,6 +92,7 @@ Atelier Iris 2: The Azoth of Destiny,SLES-54385,No,No,No,No
 Atelier Iris 3: Grand Phantasm,SLES-54822,No,No,No,No
 Atelier Iris: Eternal Mana,SLES-53764,No,No,No,No
 Athens 2004,SCES-52410,No,No,No,No
+Athens 2004 (Platinum),SCES-52410-P,No,No,No,No
 Atlantis III: The New World,SLES-50661,No,No,No,No
 attheraces Presents: Gallop Racer,SLES-51896,No,No,No,No
 ATV Off-road Fury 4,SCES-54688,No,No,No,No
@@ -100,10 +104,10 @@ ATV: Quad Power Racing 2,SLES-50850,No,No,No,No
 Australian Idol Sing,SLES-54224,No,No,No,No
 Auto Modellista,SLES-51191,No,No,No,No
 Avatar: The Legend of Aang,SLES-54188,No,No,No,No
-Avatar: The Legend of Aang - Into the Inferno,SLES-55263,No,No,No,No
+Avatar: The Legend of Aang - Into the Inferno,SLES-55264,No,No,No,No
 Avatar: The Legend of Aang - The Burning Earth,SLES-54840,No,No,No,No
 B-Boy,SCES-53960,No,No,No,No
-Babe,SLES-54380,No,No,No,No
+Babe,SLES-54434,No,No,No,No
 Backyard Wrestling: Don't Try This at Home,SLES-51986,No,No,No,No
 Bad Boys II,SLES-51772,No,No,No,No
 Bakugan Battle Brawlers,SLES-55579,No,No,No,No
@@ -139,6 +143,7 @@ Biker Mice From Mars,SLES-54319,No,No,No,No
 Billy the Wizard: Rocket Broomstick Racing,SLES-53736,No,No,No,No
 Bionicle Heroes,SLES-54150,No,No,No,No
 Black,SLES-53886,No,No,No,No
+Black (Platinum),SLES-53886-P,No,No,No,No
 Black Market Bowling,SLES-53317,No,No,No,No
 Blade II,SLES-51013,No,No,No,No
 Blood Omen 2,SLES-50771,No,No,No,No
@@ -167,14 +172,19 @@ Britney's Dance Beat,SLES-50946,No,No,No,No
 Broken Sword: The Sleeping Dragon,SLES-51557,No,No,No,No
 Brothers in Arms: Earned in Blood,SLES-53659,No,No,No,No
 Brothers in Arms: Road To Hill 30,SLES-52888,No,No,No,No
+Brothers in Arms: Road To Hill 30 (Platinum),SLES-52888-P,No,No,No,No
 Brunswick Pro Bowling,SLES-54588,No,No,No,No
 Buffy the Vampire Slayer: Chaos Bleeds,SLES-51890,No,No,No,No
 Bujingai Swordmaster,SLES-52495,No,No,No,No
 Burnout,SLES-50445,No,No,No,No
+Burnout (Platinum),SLES-50445-P,No,No,No,No
 Burnout 2: Point of Impact,SLES-51044,No,No,No,No
+Burnout 2: Point of Impact (Platinum),SLES-51044-P,No,No,No,No
 Burnout 3: Takedown,SLES-52584,No,No,No,No
+Burnout 3: Takedown (Platinum),SLES-52584-P,No,No,No,No
 Burnout Dominator,SLES-54627,No,No,No,No
 Burnout Revenge,SLES-53507,No,No,No,No
+Burnout Revenge (Platinum),SLES-53507-P,No,No,No,No
 Bust-A-Bloc,SLES-51713,No,No,No,No
 Buzz! Brain of Oz,SCES-55419,No,No,No,No
 Buzz! Junior Ace Racers,SCES-55210,No,No,No,No
@@ -182,7 +192,7 @@ Buzz! Junior Monster Rumble,SCES-54625,No,No,No,No
 Buzz! Junior: Dino Den,SCES-54749,No,No,No,No
 Buzz! Junior: Jungle Party,SCES-54219,No,No,No,No
 Buzz! Junior: Robo Jam,SCES-54676,No,No,No,No
-Buzz! The Pop Quiz,SCES-55093,No,No,No,No
+Buzz! The Pop Quiz,SCES-55100,No,No,No,No
 Buzz! The Sports Quiz,SCES-54258,No,No,No,No
 Buzz!: The Big Quiz,SCES-53879,No,No,No,No
 Buzz!: The Hollywood Quiz,SCES-54844,No,No,No,No
@@ -198,11 +208,16 @@ Cabela's Outdoor Adventures,SLES-53749,No,No,No,No
 Cabela’s Big Game Hunter: 2005 Adventures,SLES-53107,No,No,No,No
 Cabela’s Dangerous Adventures,SLES-55331,No,No,No,No
 Call of Duty 2: Big Red One,SLES-53415,No,No,No,No
+Call of Duty 2: Big Red One (Platinum),SLES-53415-P,No,No,No,No
 Call of Duty 2: Big Red One Collector's Edition,SLES-53722,No,No,No,No
 Call of Duty 3,SLES-54166,No,No,No,No
+Call of Duty 3 (Platinum),SLES-54166-P,No,No,No,No
 Call of Duty: Finest Hour,SLES-52782,No,No,No,No
+Call of Duty: Finest Hour (Platinum),SLES-52782-P,No,No,No,No
 Call of Duty: World at War-Final Fronts,SLES-55367,No,No,No,No
+Call of Duty: World at War-Final Fronts (Platinum),SLES-55367-P,No,No,No,No
 Canis Canem Edit,SLES-53561,No,No,No,No
+Canis Canem Edit (Platinum),SLES-53561-P,No,No,No,No
 Capcom Classics Collection Vol.2,SLES-54561,No,No,No,No
 Capcom Classics Collection Vol. 1,SLES-53661,No,No,No,No
 Capcom Classics Collection Vol. 2,SLES-54561,No,No,No,No
@@ -215,7 +230,7 @@ Cartoon Kingdom,SLES-53773,No,No,No,No
 Cartoon Network Racing,SLES-54306,No,No,No,No
 Carwash Tycoon,SLES-53922,No,No,No,No
 Casino Challenge,SLES-52178,No,No,No,No
-Casper And The Ghostly Trio,SLES-54383,No,No,No,No
+Casper And The Ghostly Trio,SLES-54435,No,No,No,No
 Casper's Scare School,SLES-54672,No,No,No,No
 Castle Shikigami II: War of the Worlds,SLES-53518,No,No,No,No
 Castlevania,SLES-52118,No,No,No,No
@@ -253,16 +268,21 @@ Codename: Kids Next Door Operation V.I.D.E.O.G.A.M.E.,SLES-53685,No,No,No,No
 Cold Fear,SLES-53158,No,No,No,No
 Cold Winter,SLES-52963,No,No,No,No
 Colin McRae Rally 04,SLES-51824,No,No,No,No
+Colin McRae Rally 04 (Platinum),SLES-51824-P,No,No,No,No
 Colin McRae Rally 2005,SLES-52636,No,No,No,No
+Colin McRae Rally 2005 (Platinum),SLES-52636-P,No,No,No,No
 Colin McRae Rally 3,SLES-51117,No,No,No,No
+Colin McRae Rally 3 (Platinum),SLES-51117-P,No,No,No,No
 Colosseum: Road to Freedom,SLES-53356,No,No,No,No
 Combat Ace,SLES-53924,No,No,No,No
 Commandos 2: Men of Courage,SLES-50859,No,No,No,No
 Commandos: Strike Force,SLES-52768,No,No,No,No
 Conflict Vietnam,SLES-52630,No,No,No,No
+Conflict Vietnam (Platinum),SLES-52630-P,No,No,No,No
 Conflict Zone,SLES-50221,No,No,No,No
 Conflict: Desert Storm,SLES-50902,No,No,No,No
 Conflict: Desert Storm II,SLES-51523,No,No,No,No
+Conflict: Desert Storm II (Platinum),SLES-51523-P,No,No,No,No
 Conflict: Global Storm,SLES-52573,No,No,No,No
 Constantine The Video Game,SLES-52872,No,No,No,No
 Contra: Shattered Soldier,SLES-51284,No,No,No,No
@@ -271,10 +291,14 @@ Corvette,SLES-52219,No,No,No,No
 Countryside Bears,SLES-52291,No,No,No,No
 Crash 'n' Burn,SLES-52339,No,No,No,No
 Crash Bandicoot: The Wrath of Cortex,SLES-50386,No,No,No,No
+Crash Bandicoot: The Wrath of Cortex (Platinum),SLES-50386-P,No,No,No,No
 Crash Nitro Kart,SLES-51511,No,No,No,No
+Crash Nitro Kart (Platinum),SLES-51511-P,No,No,No,No
 Crash of the Titans,SLES-54841,No,No,No,No
 Crash Tag Team Racing,SLES-53439,No,No,No,No
+Crash Tag Team Racing (Platinum),SLES-53439-P,No,No,No,No
 Crash Twinsanity,SLES-52568,No,No,No,No
+Crash Twinsanity (Platinum),SLES-52568-P,No,No,No,No
 Crash: Mind over Mutant,SLES-55204,No,No,No,No
 Crashed,SLES-50843,No,No,No,No
 Crazy Chicken X,SLES-54468,No,No,No,No
@@ -283,6 +307,7 @@ Crazy Frog Racer 2,SLES-54549,No,No,No,No
 Crazy Golf,SLES-53000,No,No,No,No
 Crazy Golf: World Tour,SLES-53318,No,No,No,No
 Crazy Taxi,SLES-50215,No,No,No,No
+Crazy Taxi (Platinum),SLES-50215-P,No,No,No,No
 Crescent Suzuki Racing,SLES-52044,No,No,No,No
 Cricket 07,SLES-54396,No,No,No,No
 Cricket 2002,SLES-50424,No,No,No,No
@@ -316,6 +341,7 @@ Dave Mirra Freestyle BMX 2,SLES-50217,No,No,No,No
 David Beckham Soccer,SLES-50243,No,No,No,No
 Dead Eye Jim,SLES-54814,No,No,No,No
 Dead or Alive 2,SCES-50003,No,No,No,No
+Dead or Alive 2 (Platinum),SCES-50003-P,No,No,No,No
 Dead to Rights,SLES-51581,No,No,No,No
 Dead to Rights II,SLES-53424,No,No,No,No
 Deadly Skies III,SLES-52284,No,No,No,No
@@ -334,6 +360,7 @@ Detonator,SLES-52041,No,No,No,No
 Deus Ex,SLES-50804,No,No,No,No
 Devil Kings,SLES-53870,No,No,No,No
 Devil May Cry,SLES-50358,No,No,No,No
+Devil May Cry (Platinum),SLES-50358-P,No,No,No,No
 Devil May Cry 2,SLES-82011,No,No,No,No
 Devil May Cry 3,SLES-53038,No,No,No,No
 Devil May Cry 3: Special Edition,SLES-54186,No,No,No,No
@@ -351,15 +378,16 @@ Disney G-Force,SLES-55499,No,No,No,No
 Disney Golf,SLES-51042,No,No,No,No
 Disney Move,SLES-52922,No,No,No,No
 Disney Pixar Cars,SLES-53624,No,No,No,No
+Disney Pixar Cars (Platinum),SLES-53624-P,No,No,No,No
 "Disney Pixar's Monsters, Inc. Scare Island",SCES-50595,No,No,No,No
 Disney Princess: Enchanted Journey,SLES-54837,No,No,No,No
 Disney Sing It,SLES-55392,No,No,No,No
 Disney Sing It: High School Musical 3: Senior Year,SLES-55396,No,No,No,No
-Disney Sing It: Pop Hits,SLES-55942,No,No,No,No
+Disney Sing It: Pop Hits,SLES-55542,No,No,No,No
 Disney: Think Fast,SLES-55394,No,No,No,No
 Disney. Pixar Ratatouille,SLES-54733,No,No,No,No
 Disney.Pixar UP,SLES-55522,No,No,No,No
-Disney.Pixar Wall.E,SLES-55185,No,No,No,No
+Disney.Pixar Wall.E,SLES-55184,No,No,No,No
 Disney's Dinosaur,SLES-50043,No,No,No,No
 Disney's Donald Duck PK,SLES-50773,No,No,No,No
 Disney's Extreme Skate Adventure,SLES-51720,No,No,No,No
@@ -383,11 +411,16 @@ Dr. Muto,SLES-50710,No,No,No,No
 Drag Racer USA,SLES-54155,No,No,No,No
 Dragon Ball Z Budokai 3,SLES-52730,No,No,No,No
 Dragon Ball Z: Budokai,SLES-51233,No,No,No,No
+Dragon Ball Z: Budokai (Platinum),SLES-51233-P,No,No,No,No
 Dragon Ball Z: Budokai 2,SLES-51839,No,No,No,No
+Dragon Ball Z: Budokai 2 (Platinum),SLES-51839-P,No,No,No,No
 Dragon Ball Z: Budokai Tenkaichi,SLES-53200,No,No,No,No
+Dragon Ball Z: Budokai Tenkaichi (Platinum),SLES-53200-P,No,No,No,No
 Dragon Ball Z: Budokai Tenkaichi 2,SLES-54164,No,No,No,No
 Dragon Ball Z: Budokai Tenkaichi 3,SLES-54945,No,No,No,No
+Dragon Ball Z: Budokai Tenkaichi 3 (Platinum),SLES-54945-P,No,No,No,No
 Dragon Quest VIII: The Journey of the Cursed King,SLES-53974,No,No,No,No
+Dragon Quest VIII: The Journey of the Cursed King (Platinum),SLES-53974-P,No,No,No,No
 Dragon Rage,SLES-50630,No,No,No,No
 Dragon’s Lair 3D Special Edition,SLES-51696,No,No,No,No
 Drakan: The Ancients’ Gates,SCES-50006,No,No,No,No
@@ -403,6 +436,7 @@ Dynasty Tactics,SLES-51265,No,No,No,No
 Dynasty Tactics 2,SLES-51867,No,No,No,No
 Dynasty Warriors 2,SLES-50057,No,No,No,No
 Dynasty Warriors 3,SLES-50641,No,No,No,No
+Dynasty Warriors 3 (Platinum),SLES-50641-P,No,No,No,No
 Dynasty Warriors 3: Xtreme Legends,SLES-51441,No,No,No,No
 Dynasty Warriors 4,SLES-51661,No,No,No,No
 Dynasty Warriors 4: Empires,SLES-52591,No,No,No,No
@@ -417,6 +451,7 @@ El Tigre: The Adventures of Manny Rivera,SLES-55138,No,No,No,No
 Endgame,SLES-50936,No,No,No,No
 Energy Airforce,SLES-51646,No,No,No,No
 Enter the Matrix,SLES-51203,No,No,No,No
+Enter the Matrix (Platinum),SLES-51203-P,No,No,No,No
 Eragon,SLES-54159,No,No,No,No
 Escape From Monkey Island,SLES-50225,No,No,No,No
 ESPN National Hockey Night,SLES-50171,No,No,No,No
@@ -439,14 +474,19 @@ Eye Toy Play Hero,SCES-55038,No,No,No,No
 Eye Toy Play: PomPom Party,SCES-55083,No,No,No,No
 Eye Toy: Antigrav,SCES-53055,No,No,No,No
 Eye Toy: Groove,SCES-51895,No,No,No,No
+Eye Toy: Groove (Platinum),SCES-51895-P,No,No,No,No
 Eye Toy: Kinetic,SCES-52883,No,No,No,No
 Eye Toy: Kinetic Combat,SCES-54148,No,No,No,No
 Eye Toy: Monkey Mania,SCES-52930,No,No,No,No
 Eye Toy: Play,SCES-51513,No,No,No,No
+Eye Toy: Play (Platinum),SCES-51513-P,No,No,No,No
 Eye Toy: Play 2,SCES-52748,No,No,No,No
+Eye Toy: Play 2 (Platinum),SCES-52748-P,No,No,No,No
 Eye Toy: Play 3,SCES-53315,No,No,No,No
+Eye Toy: Play 3 (Platinum),SCES-53315-P,No,No,No,No
 Eye Toy: Play Astro Zoo,SCES-54538,No,No,No,No
 Eye Toy: Play Sports,SCES-54094,No,No,No,No
+Eye Toy: Play Sports (Platinum),SCES-54094-P,No,No,No,No
 Eye Toy: Spy Toy,SCES-53347,No,No,No,No
 F1 2001,SLES-50423,No,No,No,No
 F1 Championship Season 2000,SLES-50017,No,No,No,No
@@ -461,30 +501,41 @@ Fantavision,SCES-50002,No,No,No,No
 Fatal Fury Battle Archives Vol. 1,SLES-55231,No,No,No,No
 Ferrari F355 Challenge,SCES-50956,No,No,No,No
 FIFA 06,SLES-53529,No,No,No,No
+FIFA 06 (Platinum),SLES-53529-P,No,No,No,No
 FIFA 07,SLES-54240,No,No,No,No
+FIFA 07 (Platinum),SLES-54240-P,No,No,No,No
 FIFA 08,SLES-54870,No,No,No,No
 FIFA 09,SLES-55243,No,No,No,No
 FIFA 10,SLES-55585,No,No,No,No
+FIFA 10 (Platinum),SLES-55585-P,No,No,No,No
 FIFA 11,SLES-55642,No,No,No,No
 FIFA 12,SLES-55652,No,No,No,No
 FIFA 13,SLES-55664,No,No,No,No
 FIFA 2001,SLES-50011,No,No,No,No
 FIFA Football 2002,SLES-50464,No,No,No,No
 FIFA Football 2003,SLES-51197,No,No,No,No
+FIFA Football 2003 (Platinum),SLES-51197-P,No,No,No,No
 FIFA Football 2004,SLES-51953,No,No,No,No
+FIFA Football 2004 (Platinum),SLES-51953-P,No,No,No,No
 FIFA Football 2005,SLES-52559,No,No,No,No
 FIFA Street,SLES-53064,No,No,No,No
+FIFA Street (Platinum),SLES-53064-P,No,No,No,No
 FIFA Street 2,SLES-53796,No,No,No,No
+FIFA Street 2 (Platinum),SLES-53796-P,No,No,No,No
 FIFA World Cup: Germany 2006,SLES-54061,No,No,No,No
 Fight Club,SLES-52718,No,No,No,No
 Fight Night 2004,SLES-52374,No,No,No,No
 Fight Night: Round 3,SLES-53982,No,No,No,No
 Fighting Angels,SLES-53408,No,No,No,No
 Final Fantasy X,SCES-50490,No,No,No,No
+Final Fantasy X (Platinum),SCES-50490-P,No,No,No,No
 Final Fantasy X-2,SLES-51815,No,No,No,No
+Final Fantasy X-2 (Platinum),SLES-51815-P,No,No,No,No
 Final Fantasy XII,SLES-54354,No,No,No,No
+Final Fantasy XII (Platinum),SLES-54354-P,No,No,No,No
 Final Fight: Streetwise,SLES-53853,No,No,No,No
 Finding Nemo,SLES-51755,No,No,No,No
+Finding Nemo (Platinum),SLES-51755-P,No,No,No,No
 Fire Blade,SLES-50716,No,No,No,No
 Firefighter F.D.18,SLES-52096,No,No,No,No
 Fishing Fantasy,SLES-53236,No,No,No,No
@@ -504,9 +555,13 @@ Ford vs. Chevy,SLES-53698,No,No,No,No
 Forgotten Realms-Demon Stone,SLES-52669,No,No,No,No
 Formula Challenge,SLES-52403,No,No,No,No
 Formula One 04,SCES-52042,No,No,No,No
+Formula One 04 (Platinum),SCES-52042-P,No,No,No,No
 Formula One 05,SCES-53033,No,No,No,No
+Formula One 05 (Platinum),SCES-53033-P,No,No,No,No
 Formula One 06,SCES-53950,No,No,No,No
+Formula One 06 (Platinum),SCES-53950-P,No,No,No,No
 Formula One 2001,SCES-50004,No,No,No,No
+Formula One 2001 (Platinum),SCES-50004-P,No,No,No,No
 Formula One 2002,SCES-51004,No,No,No,No
 Formula One 2003,SCES-51592,No,No,No,No
 Forty 4 Party,SLES-53487,No,No,No,No
@@ -551,7 +606,9 @@ Go Go Golf,SLES-51055,No,No,No,No
 Go Kart Rally,SLES-54726,No,No,No,No
 God Hand,SLES-54490,No,No,No,No
 God of War,SCES-53133,No,No,No,No
+God of War (Platinum),SCES-53133-P,No,No,No,No
 God of War II,SCES-54206,No,No,No,No
+God of War II (Platinum),SCES-54206-P,No,No,No,No
 God of War II,SCES-54206,No,No,No,No
 Godzilla Unleashed,SLES-54960,No,No,No,No
 Godzilla: Save the Earth,SLES-52766,No,No,No,No
@@ -560,16 +617,24 @@ Gottlieb Pinball Classics,SLES-54181,No,No,No,No
 Gradius III & IV,SLES-50038,No,No,No,No
 Gradius V,SLES-52095,No,No,No,No
 Gran Turismo 3: A-Spec,SCES-50294,No,No,No,No
+Gran Turismo 3: A-Spec (Platinum),SCES-50294-P,No,No,No,No
 Gran Turismo 4,SCES-51719,No,No,No,No
+Gran Turismo 4 (Platinum),SCES-51719-P,No,No,No,No
 Gran Turismo 4 Prologue,SCES-52438,No,No,No,No
 Gran Turismo Concept 2002 Tokyo-Geneva,SCES-50858,No,No,No,No
+Gran Turismo Concept 2002 Tokyo-Geneva (Platinum),SCES-50858-P,No,No,No,No
 Grand Prix Challenge,SLES-51296,No,No,No,No
 Grand Theft Auto Double Pack,SLES-51061-T,No,No,No,No
 Grand Theft Auto III,SLES-50330,No,No,No,No
+Grand Theft Auto III (Platinum),SLES-50330-P,No,No,No,No
 Grand Theft Auto: Liberty City Stories,SLES-54135,No,No,No,No
+Grand Theft Auto: Liberty City Stories (Platinum),SLES-54135-P,No,No,No,No
 Grand Theft Auto: San Andreas,SLES-52541,No,No,No,No
+Grand Theft Auto: San Andreas (Platinum),SLES-52541-P,No,No,No,No
 Grand Theft Auto: Vice City,SLES-51061,No,No,No,No
+Grand Theft Auto: Vice City (Platinum),SLES-51061-P,No,No,No,No
 Grand Theft Auto: Vice City Stories,SLES-54622,No,No,No,No
+Grand Theft Auto: Vice City Stories (Platinum),SLES-54622-P,No,No,No,No
 Grandia II,SLES-50498,No,No,No,No
 GrimGrimoire,SLES-54897,No,No,No,No
 Grooverider Slot Car Racing,SLES-51999,No,No,No,No
@@ -599,6 +664,7 @@ Half Life,SLES-50504,No,No,No,No
 Hamster Heroes,SLES-53006,No,No,No,No
 Hannah Montana: Spotlight World Tour,SLES-55293,No,No,No,No
 Happy Feet,SLES-54421,No,No,No,No
+Happy Feet (Platinum),SLES-54421-P,No,No,No,No
 Harley-Davidson Motor Cycles: Race to the Rally,SLES-54606,No,No,No,No
 Harry Potter and the Chamber of Secrets,SLES-51192,No,No,No,No
 Harry Potter and the Goblet of Fire,SLES-53726,No,No,No,No
@@ -607,6 +673,7 @@ Harry Potter and the Order of the Phoenix,SLES-54778,No,No,No,No
 Harry Potter and the Philosopher's Stone,SLES-52055,No,No,No,No
 Harry Potter and the Prisoner of Azkaban,SLES-52440,No,No,No,No
 Harry Potter: Quidditch World Cup,SLES-51787,No,No,No,No
+Harry Potter: Quidditch World Cup (Platinum),SLES-51787-P,No,No,No,No
 Harvest Fishing,SLES-53282,No,No,No,No
 Harvest Moon: A Wonderful Life Special Edition,SLES-53480,No,No,No,No
 Hasbro Family Game Night,SLES-55219,No,No,No,No
@@ -624,9 +691,10 @@ High Heat Major League Baseball 2003,SLES-50638,No,No,No,No
 High School Musical 3: Senior Year Dance!,SLES-55398,No,No,No,No
 High School Musical Sing It!,SLES-54836,No,No,No,No
 Hitman 2: Silent Assassin,SLES-50992,No,No,No,No
+Hitman 2: Silent Assassin (Platinum),SLES-50992-P,No,No,No,No
 Hitman: Blood Money,SLES-53028,No,No,No,No
 Hitman: Contracts,SLES-52132,No,No,No,No
-Home Alone,SLES-54469,No,No,No,No
+Home Alone,SLES-54472,No,No,No,No
 Homerun,SLES-51812,No,No,No,No
 Horsez,SLES-54393,No,No,No,No
 Horsez - Ranch Rescue,SLES-54994,No,No,No,No
@@ -635,6 +703,7 @@ Hot Wheels: Beat That!,SLES-54971,No,No,No,No
 Hot Wheels: Velocity X Maximum Justice,SLES-51063,No,No,No,No
 Hot Wheels: World Race,SLES-51879,No,No,No,No
 Hulk,SLES-51508,No,No,No,No
+Hulk (Platinum),SLES-51508-P,No,No,No,No
 Hummer Badlands,SLES-54158,No,No,No,No
 Hunter: The Reckoning – Wayward,SLES-51823,No,No,No,No
 Hyper Street Fighter II - The Anniversary Edition,SLES-52444,No,No,No,No
@@ -664,13 +733,20 @@ Jacked,SLES-53778,No,No,No,No
 Jackie Chan Adventures,SCES-52412,No,No,No,No
 Jade Cocoon 2,SLES-50735,No,No,No,No
 Jak 3,SCES-52460,No,No,No,No
+Jak 3 (Platinum),SCES-52460-P,No,No,No,No
 Jak and Daxter: The Lost Frontier,SCES-55510,No,No,No,No
 Jak and Daxter: The Precursor Legacy,SCES-50361,No,No,No,No
+Jak and Daxter: The Precursor Legacy (Platinum),SCES-50361-P,No,No,No,No
 Jak II: Renegade,SCES-51608,No,No,No,No
+Jak II: Renegade (Platinum),SCES-51608-P,No,No,No,No
 Jak X,SCES-53286,No,No,No,No
+Jak X (Platinum),SCES-53286-P,No,No,No,No
 James Bond 007: Agent Under Fire,SLES-50539,No,No,No,No
+James Bond 007: Agent Under Fire (Platinum),SLES-50539-P,No,No,No,No
 James Bond 007: Everything or Nothing,SLES-52005,No,No,No,No
+James Bond 007: Everything or Nothing (Platinum),SLES-52005-P,No,No,No,No
 James Bond 007: Nightfire,SLES-51258,No,No,No,No
+James Bond 007: Nightfire (Platinum),SLES-51258-P,No,No,No,No
 James Pond Codename: Robocod,SLES-53682,No,No,No,No
 Jaws Unleashed,SLES-54170,No,No,No,No
 Jeep Thrills,SLES-55275,No,No,No,No
@@ -681,9 +757,10 @@ Jet Ski Riders,SLES-50552,No,No,No,No
 Johnny Bravo: Date-O-Rama!,SLES-54671,No,No,No,No
 Judge Dredd: Dredd vs. Death,SLES-51649,No,No,No,No
 Juiced,SLES-53044,No,No,No,No
+Juiced (Platinum),SLES-53044-P,No,No,No,No
 Juiced 2: Hot Import Nights,SLES-54834,No,No,No,No
 Juiced 2: Hot Import Nights Collector's Edition,SLES-54834,No,No,No,No
-Jumanji,SLES-54382,No,No,No,No
+Jumanji,SLES-54436,No,No,No,No
 Jumper Griffin's Story,SLES-55129,No,No,No,No
 Junior Board Games,SLES-52776,No,No,No,No
 Jurassic Park: Operation Genesis,SLES-51354,No,No,No,No
@@ -700,6 +777,7 @@ Kidz Sports Basketball,SLES-52449,No,No,No,No
 Kidz Sports Ice Hockey,SLES-52722,No,No,No,No
 Killer 7,SLES-53366,No,No,No,No
 Killzone,SCES-52004,No,No,No,No
+Killzone (Platinum),SCES-52004-P,No,No,No,No
 Kim Possible: What's the Switch?,SLES-54388,No,No,No,No
 King Arthur: The Truth Behind the Legend,SLES-52861,No,No,No,No
 King Of Clubs,SLES-54731,No,No,No,No
@@ -707,7 +785,9 @@ King of Fighters 2003,SLES-53382,No,No,No,No
 King of Fighters: Maximum Impact,SLES-52898,No,No,No,No
 King of Fighters: Maximum Impact 2,SLES-54255,No,No,No,No
 Kingdom Hearts,SCES-50967,No,No,No,No
+Kingdom Hearts (Platinum),SCES-50967-P,No,No,No,No
 Kingdom Hearts II,SLES-54114,No,No,No,No
+Kingdom Hearts II (Platinum),SLES-54114-P,No,No,No,No
 Klonoa 2: Lunatea's Veil,SCES-50354,No,No,No,No
 Knight Rider,SLES-51011,No,No,No,No
 Knight Rider 2: The Game,SLES-52836,No,No,No,No
@@ -719,9 +799,12 @@ La Pucelle: Tactics,SLES-52978,No,No,No,No
 Lake Masters Ex -PS2,SLES-50351,No,No,No,No
 Land Rover & Ford Off Road,SLES-55032,No,No,No,No
 Lara Croft Tomb Raider: Anniversary,SLES-54674,No,No,No,No
+Lara Croft Tomb Raider: Anniversary (Platinum),SLES-54674-P,No,No,No,No
 Lara Croft Tomb Raider: Anniversary Collectors Edition,SLES-54674,No,No,No,No
 Lara Croft Tomb Raider: Legend,SLES-53908,No,No,No,No
+Lara Croft Tomb Raider: Legend (Platinum),SLES-53908-P,No,No,No,No
 Lara Croft Tomb Raider: The Angel of Darkness,SLES-51227,No,No,No,No
+Lara Croft Tomb Raider: The Angel of Darkness (Platinum),SLES-51227-P,No,No,No,No
 Largo Winch: Empire Under Threat,SLES-50841,No,No,No,No
 Lassie,SLES-54669,No,No,No,No
 Le Tour De France,SLES-50570,No,No,No,No
@@ -734,10 +817,13 @@ Legends of Wrestling,SLES-50107,No,No,No,No
 Legion: The Legend of Excalibur,SLES-50273,No,No,No,No
 LEGO Batman: The Videogame,SLES-55135,No,No,No,No
 LEGO Indiana Jones: The Original Adventures,SLES-55133,No,No,No,No
+LEGO Indiana Jones: The Original Adventures (Platinum),SLES-55133-P,No,No,No,No
 LEGO Island Xtreme Stunts,SLES-51153,No,No,No,No
 LEGO Racers 2,SLES-50443,No,No,No,No
 LEGO Star Wars II: The Original Trilogy,SLES-54221,No,No,No,No
+LEGO Star Wars II: The Original Trilogy (Platinum),SLES-54221-P,No,No,No,No
 LEGO Star Wars: The Video Game,SLES-53194,No,No,No,No
+LEGO Star Wars: The Video Game (Platinum),SLES-53194-P,No,No,No,No
 Lemmings,SCES-54145,No,No,No,No
 Lemony Snicket's: A Series of Unfortunate Events,SLES-52807,No,No,No,No
 Let's Ride: Silver Buckle Stables,SLES-55136,No,No,No,No
@@ -757,6 +843,7 @@ Lumines Plus,SLES-54336,No,No,No,No
 Luxor: Pharaoh's Challenge,SLES-55064,No,No,No,No
 Mace Griffin: Bounty Hunter,SLES-51653,No,No,No,No
 Madagascar,SLES-53225,No,No,No,No
+Madagascar (Platinum),SLES-53225-P,No,No,No,No
 Madagascar: Escape 2 Africa,SLES-55374,No,No,No,No
 Madden NFL 06,SLES-53510,No,No,No,No
 Madden NFL 07,SLES-54248,No,No,No,No
@@ -792,15 +879,20 @@ Master Rallye,SLES-50906,No,No,No,No
 Masters of the Universe He-Man: Defender of Grayskull,SLES-53035,No,No,No,No
 Mat Hoffman’s Pro BMX 2,SLES-50870,No,No,No,No
 Max Payne,SLES-50325,No,No,No,No
+Max Payne (Platinum),SLES-50325-P,No,No,No,No
 Max Payne 2: The Fall of Max Payne,SLES-51954,No,No,No,No
+Max Payne 2: The Fall of Max Payne (Platinum),SLES-51954-P,No,No,No,No
 Maximo,SLES-50703,No,No,No,No
 Maximo vs. Army of Zin,SLES-51759,No,No,No,No
 Maxxed Out Racing,SLES-51622,No,No,No,No
 MDK2: Armageddon,SLES-50248,No,No,No,No
 Medal of Honor Frontline,SLES-50684,No,No,No,No
+Medal of Honor Frontline (Platinum),SLES-50684-P,No,No,No,No
 Medal of Honor Vanguard,SLES-54683,No,No,No,No
+Medal of Honor Vanguard (Platinum),SLES-54683-P,No,No,No,No
 Medal of Honor: European Assault,SLES-53332,No,No,No,No
 Medal of Honor: Rising Sun,SLES-51873,No,No,No,No
+Medal of Honor: Rising Sun (Platinum),SLES-51873-P,No,No,No,No
 Meet the Robinsons,SLES-54510,No,No,No,No
 Mega Man X: Command Mission,SLES-52832,No,No,No,No
 Mega Man X7,SLES-51885,No,No,No,No
@@ -812,8 +904,10 @@ Mercenaries 2: World in Flames,SLES-54997,No,No,No,No
 Mercenaries: Playground of Destruction,SLES-52588,No,No,No,No
 Metal Arms: Glitch in the System,SLES-51758,No,No,No,No
 Metal Gear Solid 2: Sons of Liberty,SLES-50383,No,No,No,No
+Metal Gear Solid 2: Sons of Liberty (Platinum),SLES-50383-P,No,No,No,No
 Metal Gear Solid 2: Substance,SLES-82009,No,No,No,No
 Metal Gear Solid 3: Snake Eater,SLES-82013,No,No,No,No
+Metal Gear Solid 3: Snake Eater (Platinum),SLES-82013-P,No,No,No,No
 Metal Gear Solid 3: Subsistence,SLES-82042,No,No,No,No
 Metal Slug 3,SLES-52599,No,No,No,No
 Metal Slug 4,SLES-53380,No,No,No,No
@@ -827,6 +921,7 @@ Midnight Club,SLES-50054,No,No,No,No
 Midnight Club 3: DUB Edition,SLES-52942,No,No,No,No
 Midnight Club 3: DUB Edition Remix,SLES-53717,No,No,No,No
 Midnight Club II,SLES-51054,No,No,No,No
+Midnight Club II (Platinum),SLES-51054-P,No,No,No,No
 Midnight Club: Street Edition,SLES-50054-P,No,No,No,No
 Midway Arcade Treasures,SLES-51927,No,No,No,No
 Midway Arcade Treasures 2,SLES-52844,No,No,No,No
@@ -851,14 +946,17 @@ Monsters vs. Aliens,SLES-55486,No,No,No,No
 Mortal Kombat Armageddon,SLES-54156,No,No,No,No
 Mortal Kombat Deception,SLES-52705,No,No,No,No
 Mortal Kombat: Deadly Alliance,SLES-50717,No,No,No,No
+Mortal Kombat: Deadly Alliance (Platinum),SLES-50717-P,No,No,No,No
 Mortal Kombat: Shaolin Monks,SLES-53524,No,No,No,No
 Motocross Mania 3,SLES-53092,No,No,No,No
 MotoGP,SCES-50034,No,No,No,No
+MotoGP (Platinum),SCES-50034-P,No,No,No,No
 MotoGP 07,SLES-54959,No,No,No,No
 MotoGP 08,SLES-55266,No,No,No,No
 MotoGP 2,SCES-50409,No,No,No,No
 MotoGP 3,SCES-50982,No,No,No,No
 MotoGP 4,SCES-52892,No,No,No,No
+MotoGP 4 (Platinum),SCES-52892-P,No,No,No,No
 Motor Mayhem,SLES-50438,No,No,No,No
 Motorbike King,SLES-52518,No,No,No,No
 Motorsiege: Warriors of Primetime,SLES-51605,No,No,No,No
@@ -867,11 +965,13 @@ Mouse Police,SLES-52370,No,No,No,No
 Mr. Bean,SLES-54666,No,No,No,No
 Mr. Golf,SLES-51493,No,No,No,No
 MTV: Music Generator 2,SLES-50182,No,No,No,No
+MTV: Music Generator 2 (Platinum),SLES-50182-P,No,No,No,No
 MTV: Music Generator 3,SLES-52404,No,No,No,No
 MTX: Mototrax,SLES-52289,No,No,No,No
 Muppets Party Cruise,SLES-52230,No,No,No,No
 Mx Superfly featuring Ricky Carmichael and Chad Reed,SLES-51038,No,No,No,No
 MX vs. ATV Unleashed,SLES-53106,No,No,No,No
+MX vs. ATV Unleashed (Platinum),SLES-53106-P,No,No,No,No
 MX vs. ATV Untamed,SLES-55050,No,No,No,No
 MX World Tour,SLES-52864,No,No,No,No
 MX2002 featuring Ricky Carmichael,SLES-50428,No,No,No,No
@@ -921,12 +1021,16 @@ NBA Street Vol. 2,SLES-51481,No,No,No,No
 Need for Speed Carbon Collector's Edition,SLES-54492,No,No,No,No
 Need for Speed Hot Pursuit 2,SLES-50731,No,No,No,No
 Need for Speed: Carbon,SLES-54321,No,No,No,No
+Need for Speed: Carbon (Platinum),SLES-54321-P,No,No,No,No
 Need for Speed: Most Wanted,SLES-53557,No,No,No,No
+Need for Speed: Most Wanted (Platinum),SLES-53557-P,No,No,No,No
 Need for Speed: Most Wanted - Black Edition,SLES-53857,No,No,No,No
 Need for Speed: ProStreet,SLES-55002,No,No,No,No
 Need for Speed: Undercover,SLES-55349,No,No,No,No
 Need for Speed: Underground,SLES-51967,No,No,No,No
+Need for Speed: Underground (Platinum),SLES-51967-P,No,No,No,No
 Need for Speed: Underground 2,SLES-52725,No,No,No,No
+Need for Speed: Underground 2 (Platinum),SLES-52725-P,No,No,No,No
 NeoGeo Battle Coliseum,SLES-54395,No,No,No,No
 NFL 2K3,SLES-51339,No,No,No,No
 NFL Street 2,SLES-52982,No,No,No,No
@@ -940,11 +1044,11 @@ NHL 2003,SLES-51151,No,No,No,No
 NHL 2004,SLES-51798,No,No,No,No
 NHL 2005,SLES-52673,No,No,No,No
 NHL 2K6,SLES-53686,No,No,No,No
-NHL 2K7,SLES-54207,No,No,No,No
+NHL 2K7,SLES-54211,No,No,No,No
 NHL Hitz Pro,SLES-51840,No,No,No,No
 Nickelodeon Go Diego Go! Great Dinosaur Rescue,SLES-55284,No,No,No,No
-Nicktoons Unite!,SLES-53563,No,No,No,No
-Nicktoons: Attack of the Toybots,SLES-51990,No,No,No,No
+Nicktoons Unite!,SLES-53634,No,No,No,No
+Nicktoons: Attack of the Toybots,SLES-54990,No,No,No,No
 Nightshade,SLES-52238,No,No,No,No
 Ninja Assault,SCES-50889,No,No,No,No
 Nitrobike,SLES-55192,No,No,No,No
@@ -961,9 +1065,11 @@ Okami,SLES-54439,No,No,No,No
 One Piece: Grand Adventure,SLES-54165,No,No,No,No
 One Piece: Grand Battle,SLES-53579,No,No,No,No
 Oni,SLES-50134,No,No,No,No
+Oni (Platinum),SLES-50134-P,No,No,No,No
 Onimusha 2: Samurai's Destiny,SLES-50978,No,No,No,No
 Onimusha 3,SLES-51914,No,No,No,No
 Onimusha: Warlords,SLES-50247,No,No,No,No
+Onimusha: Warlords (Platinum),SLES-50247-P,No,No,No,No
 Open Season,SLES-54310,No,No,No,No
 Operation Air Assault,SLES-52572,No,No,No,No
 Operation Air Assault 2,SLES-54804,No,No,No,No
@@ -999,6 +1105,7 @@ Pimp My Ride,SLES-54607,No,No,No,No
 Pinball Fun,SLES-52393,No,No,No,No
 Pinball Hall of Fame,SLES-52863,No,No,No,No
 Pirates of the Caribbean: At World's End,SLES-54179,No,No,No,No
+Pirates of the Caribbean: At World's End (Platinum),SLES-54179-P,No,No,No,No
 Pirates of the Caribbean: The Legend of Jack Sparrow,SLES-54083,No,No,No,No
 Pirates: The Legend of Black Kat,SLES-50680,No,No,No,No
 Pitfall: The Lost Expedition,SLES-51686,No,No,No,No
@@ -1022,15 +1129,21 @@ Premier Manager 2004-2005,SLES-52958,No,No,No,No
 Pride FC Fighting Championships,SLES-51371,No,No,No,No
 Primal,SCES-51135,No,No,No,No
 Prince of Persia: The Sands of Time,SLES-51918,No,No,No,No
+Prince of Persia: The Sands of Time (Platinum),SLES-51918-P,No,No,No,No
 Prince of Persia: The Two Thrones,SLES-53777,No,No,No,No
 Prince of Persia: Warrior Within,SLES-52822,No,No,No,No
+Prince of Persia: Warrior Within (Platinum),SLES-52822-P,No,No,No,No
 Prisoner of War,SLES-50397,No,No,No,No
 Pro Evolution Soccer 2,SLES-51114,No,No,No,No
+Pro Evolution Soccer 2 (Platinum),SLES-51114-P,No,No,No,No
 Pro Evolution Soccer 2008,SLES-54913,No,No,No,No
 Pro Evolution Soccer 3,SLES-51912,No,No,No,No
 Pro Evolution Soccer 4,SLES-52760,No,No,No,No
+Pro Evolution Soccer 4 (Platinum),SLES-52760-P,No,No,No,No
 Pro Evolution Soccer 5,SLES-53544,No,No,No,No
+Pro Evolution Soccer 5 (Platinum),SLES-53544-P,No,No,No,No
 Pro Evolution Soccer 6,SLES-54203,No,No,No,No
+Pro Evolution Soccer 6 (Platinum),SLES-54203-P,No,No,No,No
 Pro Stroke Golf,SLES-54075,No,No,No,No
 Pro Tennis WTA Tour,SLES-50752,No,No,No,No
 Project Eden,SLES-50553,No,No,No,No
@@ -1054,14 +1167,20 @@ Raging Blades,SLES-51235,No,No,No,No
 Rampage: Total Destruction,SLES-53800,No,No,No,No
 Rapala Pro Fishing,SLES-52900,No,No,No,No
 Ratchet & Clank,SCES-50916,No,No,No,No
+Ratchet & Clank (Platinum),SCES-50916-P,No,No,No,No
 Ratchet & Clank 2: Locked And Loaded,SCES-51607,No,No,No,No
+Ratchet & Clank 2: Locked And Loaded (Platinum),SCES-51607-P,No,No,No,No
 Ratchet & Clank 3: Up Your Arsenal,SCES-52456,No,No,No,No
+Ratchet & Clank 3: Up Your Arsenal (Platinum),SCES-52456-P,No,No,No,No
 Ratchet & Clank: Size Matters,SCES-55019,No,No,No,No
 Ratchet: Gladiator,SCES-53285,No,No,No,No
+Ratchet: Gladiator (Platinum),SCES-53285-P,No,No,No,No
 Rayman 3: Hoodlum Havoc,SLES-51222,No,No,No,No
+Rayman 3: Hoodlum Havoc (Platinum),SLES-51222-P,No,No,No,No
 Rayman M,SLES-50457,No,No,No,No
 Rayman Raving Rabbids,SLES-54307,No,No,No,No
 Rayman Revolution,SLES-50044,No,No,No,No
+Rayman Revolution (Platinum),SLES-50044-P,No,No,No,No
 RC Revenge Pro,SLES-50077,No,No,No,No
 RC Toy Machines,SLES-52999,No,No,No,No
 Ready 2 Rumble Boxing: Round 2,SLES-50010,No,No,No,No
@@ -1070,15 +1189,19 @@ Realm of the Dead,SLES-54339,No,No,No,No
 Rebel Raiders Operation Nighthawk,SLES-53413,No,No,No,No
 Red Dead Revolver,SLES-52478,No,No,No,No
 Red Faction,SLES-50277,No,No,No,No
+Red Faction (Platinum),SLES-50277-P,No,No,No,No
 Red Faction II,SLES-51133,No,No,No,No
 Red Ninja: End of Honor,SLES-53025,No,No,No,No
 RedCard,SLES-50711,No,No,No,No
 Reel Fishing III,SLES-51308,No,No,No,No
 Reservoir Dogs,SLES-53775,No,No,No,No
 Resident Evil - Code: Veronica X,SLES-50306,No,No,No,No
+Resident Evil - Code: Veronica X (Platinum),SLES-50306-P,No,No,No,No
 Resident Evil 4,SLES-53702,No,No,No,No
+Resident Evil 4 (Platinum),SLES-53702-P,No,No,No,No
 Resident Evil Dead Aim,SLES-51448,No,No,No,No
 Resident Evil Outbreak,SLES-51589,No,No,No,No
+Resident Evil Outbreak (Platinum),SLES-51589-P,No,No,No,No
 Resident Evil Outbreak: File #2,SLES-53319,No,No,No,No
 Resident Evil Survivor 2 – Code: Veronica,SLES-50650,No,No,No,No
 Retro Classics - 8 Arcade Classics from Yesteryears,SLES-52346,No,No,No,No
@@ -1088,6 +1211,7 @@ Rhythmic Star!,SLES-53388,No,No,No,No
 Richard Burns Rally,SLES-52323,No,No,No,No
 Ricky Ponting International Cricket 2005,SLES-53058,No,No,No,No
 Ricky Ponting International Cricket 2007,SLES-54231,No,No,No,No
+Ricky Ponting International Cricket 2007 (Platinum),SLES-54231-P,No,No,No,No
 Ridge Racer V,SCES-50000,No,No,No,No
 Riding Spirits,SLES-50963,No,No,No,No
 Riding Spirits 2,SLES-52277,No,No,No,No
@@ -1160,6 +1284,7 @@ Shadow of Memories,SLES-50112,No,No,No,No
 Shadow of Rome,SLES-52950,No,No,No,No
 Shadow of the Colossus,SCES-53326,No,No,No,No
 Shadow the Hedgehog,SLES-53542,No,No,No,No
+Shadow the Hedgehog (Platinum),SLES-53542-P,No,No,No,No
 Shamu's Deep Sea Adventures,SLES-53804,No,No,No,No
 Shark Tale,SLES-52536,No,No,No,No
 Shaun Palmer's Pro Snowboarder,SLES-50400,No,No,No,No
@@ -1176,6 +1301,7 @@ Shinobido: Way of the Ninja,SCES-53931,No,No,No,No
 Showdown: Legends of Wrestling,SLES-52579,No,No,No,No
 Shox,SLES-51144,No,No,No,No
 Shrek 2,SLES-52379,No,No,No,No
+Shrek 2 (Platinum),SLES-52379-P,No,No,No,No
 Shrek Smash n' Crash Racing,SLES-54553,No,No,No,No
 Shrek Super Party,SLES-51382,No,No,No,No
 Shrek Super Slam,SLES-53657,No,No,No,No
@@ -1204,7 +1330,7 @@ Singstar Motown,SCES-55549,No,No,No,No
 Singstar Party,SCES-52826,No,No,No,No
 Singstar Party Hits,SCES-55077,No,No,No,No
 SingStar Pop,SCES-53178,No,No,No,No
-Singstar Pop Hits,SCES-54570,No,No,No,No
+Singstar Pop Hits,SCES-54773,No,No,No,No
 Singstar Popworld,SCES-53323,No,No,No,No
 Singstar Queen,SCES-55453,No,No,No,No
 Singstar R&B,SCES-54760,No,No,No,No
@@ -1223,11 +1349,14 @@ Sly 2: Band of Thieves,SCES-52529,No,No,No,No
 Sly 3: Honour Among Thieves,SCES-53409,No,No,No,No
 Sly Raccoon,SCES-50917,No,No,No,No
 SmackDown: Here Comes The Pain,SLES-52036,No,No,No,No
+SmackDown: Here Comes The Pain (Platinum),SLES-52036-P,No,No,No,No
 SmackDown! Shut Your Mouth,SLES-51283,No,No,No,No
+SmackDown! Shut Your Mouth (Platinum),SLES-51283-P,No,No,No,No
 Smarties Meltdown,SLES-53940,No,No,No,No
 Smash Cars,SLES-51800,No,No,No,No
 Smash Court Tennis Pro Tournament,SCES-50810,No,No,No,No
 Smash Court Tennis Pro Tournament 2,SCES-52423,No,No,No,No
+Smash Court Tennis Pro Tournament 2 (Platinum),SCES-52423-P,No,No,No,No
 Smuggler's Run,SLES-50055,No,No,No,No
 Smuggler's Run 2: Hostile Territory,SLES-50341,No,No,No,No
 Sniper Elite,SLES-51820,No,No,No,No
@@ -1242,7 +1371,9 @@ Soldier of Fortune - Gold Edition,SLES-50739,No,No,No,No
 Son of the Lion King,SLES-52293,No,No,No,No
 Sonic Gems Collection,SLES-53350,No,No,No,No
 Sonic Heroes,SLES-51950,No,No,No,No
+Sonic Heroes (Platinum),SLES-51950-P,No,No,No,No
 Sonic Mega Collection Plus,SLES-52998,No,No,No,No
+Sonic Mega Collection Plus (Platinum),SLES-52998-P,No,No,No,No
 Sonic Riders,SLES-53560,No,No,No,No
 Sonic Riders: Zero Gravity,SLES-54915,No,No,No,No
 Sonic Unleashed,SLES-55380,Yes,Yes,Yes,Yes
@@ -1251,6 +1382,7 @@ Soul Nomad & the World Eaters,SLES-55167,No,No,No,No
 Soul Reaver 2,SLES-50196,No,No,No,No
 Soulcalibur II,SLES-51799,No,No,No,No
 Soulcalibur III,SCES-53312,No,No,No,No
+Soulcalibur III (Platinum),SCES-53312-P,No,No,No,No
 Space Channel 5,SCES-50611,No,No,No,No
 Space Chimps,SLES-55348,No,No,No,No
 Space Invaders Anniversary,SLES-52313,No,No,No,No
@@ -1265,7 +1397,9 @@ Speed Racer: The Videogame,SLES-55075,No,No,No,No
 Speedboat GP,SLES-54074,No,No,No,No
 Sphinx and the Cursed Mummy,SLES-51831,No,No,No,No
 Spider-Man,SLES-50812,No,No,No,No
+Spider-Man (Platinum),SLES-50812-P,No,No,No,No
 Spider-Man 2,SLES-52372,No,No,No,No
+Spider-Man 2 (Platinum),SLES-52372-P,No,No,No,No
 Spider-Man 3,SLES-54723,No,No,No,No
 Spider-Man: Friend or Foe,SLES-54901,No,No,No,No
 Spider-Man: Web of Shadows - Amazing Allies Edition,SLES-55372,No,No,No,No
@@ -1280,7 +1414,7 @@ SpongeBob SquarePants Movin' with Friends,SLES-52906,No,No,No,No
 SpongeBob SquarePants: Battle for Bikini Bottom,SLES-51968,No,No,No,No
 "SpongeBob SquarePants: Lights, Camera, Pants!",SLES-53494,No,No,No,No
 SpongeBob SquarePants: Revenge of the Flying Dutchman,SLES-51285,No,No,No,No
-SpongeBob’s Atlantis SquarePantis,SLES-55024,No,No,No,No
+SpongeBob’s Atlantis SquarePantis,SLES-55080,No,No,No,No
 Sprint Car Challenge,SLES-52774,No,No,No,No
 Sprint Cars: Road to Knoxville,SLES-54463,No,No,No,No
 Spy Fiction,SLES-52505,No,No,No,No
@@ -1288,12 +1422,18 @@ Spy Hunter: Nowhere to Run,SLES-54130,No,No,No,No
 Spy vs. Spy,SLES-53078,No,No,No,No
 SpyHunter,SLES-50268,No,No,No,No
 Spyro: A Hero’s Tail,SLES-52569,No,No,No,No
+Spyro: A Hero’s Tail (Platinum),SLES-52569-P,No,No,No,No
 Spyro: Enter The Dragonfly,SLES-51043,No,No,No,No
+Spyro: Enter The Dragonfly (Platinum),SLES-51043-P,No,No,No,No
 SRS Street Racing Syndicate,SLES-53045,No,No,No,No
 SSX,SLES-50030,No,No,No,No
+SSX (Platinum),SLES-50030-P,No,No,No,No
 SSX 3,SLES-51697,No,No,No,No
+SSX 3 (Platinum),SLES-51697-P,No,No,No,No
 SSX on Tour,SLES-53551,No,No,No,No
+SSX on Tour (Platinum),SLES-53551-P,No,No,No,No
 SSX Tricky,SLES-50545,No,No,No,No
+SSX Tricky (Platinum),SLES-50545-P,No,No,No,No
 Star Ocean Till the End of Time,SLES-82028,No,No,No,No
 Star Trek - Shattered Universe,SLES-52209,No,No,No,No
 Star Trek: Conquest,SLES-55048,No,No,No,No
@@ -1302,10 +1442,13 @@ Star Wars : The Clone Wars,SLES-50826,No,No,No,No
 Star Wars Episode III: Revenge of the Sith,SLES-53155,No,No,No,No
 Star Wars Racer Revenge,SLES-50366,No,No,No,No
 Star Wars: Battlefront,SLES-52545,No,No,No,No
+Star Wars: Battlefront (Platinum),SLES-52545-P,No,No,No,No
 Star Wars: Battlefront II,SLES-53501,No,No,No,No
+Star Wars: Battlefront II (Platinum),SLES-53501-P,No,No,No,No
 Star Wars: Bounty Hunter,SLES-50831,No,No,No,No
 Star Wars: Jedi Starfighter,SLES-50371,No,No,No,No
 Star Wars: Starfighter,SLES-50165,No,No,No,No
+Star Wars: Starfighter (Platinum),SLES-50165-P,No,No,No,No
 Star Wars: Super Bombad Racing,SLES-50204,No,No,No,No
 Star Wars: The Force Unleashed,SLES-54658,No,No,No,No
 State of Emergency,SLES-50606,No,No,No,No
@@ -1323,8 +1466,9 @@ Street Fighter Alpha Anthology,SLES-54085,No,No,No,No
 Street Fighter EX3,SLES-50072,No,No,No,No
 Street Hoops,SLES-50862,No,No,No,No
 Strike Force Bowling,SLES-53172,No,No,No,No
-Stuart Little 3: Big Photo Adventure,SLES-53422,No,No,No,No
+Stuart Little 3: Big Photo Adventure,SCES-53422,No,No,No,No
 Stuntman,SLES-50288,No,No,No,No
+Stuntman (Platinum),SLES-50288-P,No,No,No,No
 Stuntman Ignition,SLES-54820,No,No,No,No
 Suikoden IV,SLES-52913,No,No,No,No
 Suikoden V,SLES-54087,No,No,No,No
@@ -1367,8 +1511,11 @@ Teenage Mutant Ninja Turtles 3: Mutant Nightmare,SLES-53850,No,No,No,No
 Teenage Mutant Ninja Turtles Mutant Melee,SLES-53127,No,No,No,No
 Teenage Mutant Ninja Turtles Smash Up,SLES-55565,No,No,No,No
 Tekken 4,SCES-50878,No,No,No,No
+Tekken 4 (Platinum),SCES-50878-P,No,No,No,No
 Tekken 5,SCES-53202,No,No,No,No
+Tekken 5 (Platinum),SCES-53202-P,No,No,No,No
 Tekken Tag Tournament,SCES-50001,No,No,No,No
+Tekken Tag Tournament (Platinum),SCES-50001-P,No,No,No,No
 Tenchu: Fatal Shadows,SLES-53012,No,No,No,No
 Tenchu: Wrath of Heaven,SLES-50679,No,No,No,No
 Terminator 3: Rise of the Machines,SLES-52152,No,No,No,No
@@ -1391,7 +1538,9 @@ The Fairly OddParents: Shadow Showdown,SLES-52857,No,No,No,No
 The Fast and the Furious,SLES-54483,No,No,No,No
 The Flintstones: Bedrock Racing,SLES-54473,No,No,No,No
 The Getaway,SCES-51159,No,No,No,No
+The Getaway (Platinum),SCES-51159-P,No,No,No,No
 The Getaway: Black Monday,SCES-52758,No,No,No,No
+The Getaway: Black Monday (Platinum),SCES-52758-P,No,No,No,No
 The Godfather,SLES-53967,No,No,No,No
 The Golden Compass,SLES-54996,No,No,No,No
 The Great British Football Quiz,SLES-53464,No,No,No,No
@@ -1409,12 +1558,16 @@ The King of Fighters 2002,SLES-53381,No,No,No,No
 The King of Fighters XI,SLES-54437,No,No,No,No
 The King of Fighters: The Saga Continues 2000 - 2001- PS2,SLES-52876,No,No,No,No
 The Legend of Spyro: A New Beginning,SLES-54359,No,No,No,No
+The Legend of Spyro: A New Beginning (Platinum),SLES-54359-P,No,No,No,No
 The Legend of Spyro: Dawn of the Dragon,SLES-55163,No,No,No,No
 The Legend of Spyro: The Eternal Night,SLES-54815,No,No,No,No
 The Lord of the Rings The Return of the King,SLES-52017,No,No,No,No
+The Lord of the Rings The Return of the King (Platinum),SLES-52017-P,No,No,No,No
 The Lord of the Rings: Aragorn’s Quest,SLES-55574,No,No,No,No
 The Lord of the Rings: The Third Age,SLES-52801,No,No,No,No
+The Lord of the Rings: The Third Age (Platinum),SLES-52801-P,No,No,No,No
 The Lord of the Rings: The Two Towers,SLES-51252,No,No,No,No
+The Lord of the Rings: The Two Towers (Platinum),SLES-51252-P,No,No,No,No
 The Mark of Kri,SCES-51164,No,No,No,No
 The Matrix: Path of Neo,SLES-53462,No,No,No,No
 The Mummy - The Animated Series,SLES-52835,No,No,No,No
@@ -1430,12 +1583,16 @@ The Seed,SLES-51715,No,No,No,No
 The Shield The Game,SLES-54720,No,No,No,No
 The Simpsons Game,SLES-54904,No,No,No,No
 The Simpsons Hit & Run,SLES-51897,No,No,No,No
+The Simpsons Hit & Run (Platinum),SLES-51897-P,No,No,No,No
 The Simpsons Skateboarding,SLES-50754,No,No,No,No
 The Simpsons: Road Rage,SLES-50540,No,No,No,No
 The Sims,SLES-51257,No,No,No,No
+The Sims (Platinum),SLES-51257-P,No,No,No,No
 The Sims 2,SLES-53718,No,No,No,No
+The Sims 2 (Platinum),SLES-53718-P,No,No,No,No
 The Sims 2: Castaway,SLES-54903,No,No,No,No
 The Sims 2: Pets,SLES-54347,No,No,No,No
+The Sims 2: Pets (Platinum),SLES-54347-P,No,No,No,No
 The Sims Bustin' Out,SLES-52047,No,No,No,No
 The Sniper 2,SLES-51623,No,No,No,No
 The Sopranos: Road to Respect,SLES-54209,No,No,No,No
@@ -1452,11 +1609,14 @@ The Ultimate Trivia Quiz,SLES-53598,No,No,No,No
 The Ultimate TV & Film Quiz,SLES-53596,No,No,No,No
 The Urbz: Sims in the City,SLES-52908,No,No,No,No
 The Warriors,SLES-53443,No,No,No,No
+The Warriors (Platinum),SLES-53443-P,No,No,No,No
 The Water Horse: Legend of the Deep,SLES-54984,No,No,No,No
 The X-Files: Resist or Serve,SLES-52341,No,No,No,No
 Theme Park World,SLES-50032,No,No,No,No
 This Is Football 2002,SCES-50244,No,No,No,No
+This Is Football 2002 (Platinum),SCES-50244-P,No,No,No,No
 This is Football 2003,SCES-51039,No,No,No,No
+This is Football 2003 (Platinum),SCES-51039-P,No,No,No,No
 This is Football 2004,SCES-51613,No,No,No,No
 This Is Soccer 2003,SCES-51039,No,No,No,No
 This Is Soccer 2004,SCES-51613,No,No,No,No
@@ -1472,12 +1632,15 @@ Tiger Woods PGA Tour 09,SLES-55218,No,No,No,No
 Tiger Woods PGA Tour 2002,SLES-50728,No,No,No,No
 Tiger Woods PGA Tour 2003,SLES-51282,No,No,No,No
 Tiger Woods PGA Tour 2004,SLES-51887,No,No,No,No
+Tiger Woods PGA Tour 2004 (Platinum),SLES-51887-P,No,No,No,No
 Tiger Woods PGA Tour 2005,SLES-52509,No,No,No,No
+Tiger Woods PGA Tour 2005 (Platinum),SLES-52509-P,No,No,No,No
 Tiger Woods USA Tour 2001,SLES-50118,No,No,No,No
 Tim Burton's The Nightmare Before Christmas: Oogie's Revenge,SLES-53192,No,No,No,No
 Time Crisis 2,SCES-50300,No,No,No,No
 Time Crisis 3,SCES-51844,No,No,No,No
 TimeSplitters,SLES-50078,No,No,No,No
+TimeSplitters (Platinum),SLES-50078-P,No,No,No,No
 TimeSplitters 2,SLES-50877,No,No,No,No
 TimeSplitters: Future Perfect,SLES-52993,No,No,No,No
 TMNT Teenage Mutant Ninja Turtles,SLES-54478,No,No,No,No
@@ -1490,21 +1653,29 @@ Tom Clancy's Ghost Recon: Jungle Storm,SLES-51976,No,No,No,No
 Tom Clancy's Rainbow Six 3,SLES-52288,No,No,No,No
 Tom Clancy's Rainbow Six: Lockdown,SLES-53104,No,No,No,No
 Tom Clancy's Splinter Cell,SLES-51466,No,No,No,No
+Tom Clancy's Splinter Cell (Platinum),SLES-51466-P,No,No,No,No
 Tom Clancy's Splinter Cell Double Agent,SLES-53826,No,No,No,No
 Tom Clancy's Splinter Cell Pandora Tomorrow,SLES-52149,No,No,No,No
+Tom Clancy's Splinter Cell Pandora Tomorrow (Platinum),SLES-52149-P,No,No,No,No
 Tom Clancy's Splinter Cell: Chaos Theory,SLES-53007,No,No,No,No
 Tomb Raider: Underworld,SLES-55442,No,No,No,No
 Tony Hawk's American Wasteland,SLES-53534,No,No,No,No
+Tony Hawk's American Wasteland (Platinum),SLES-53534-P,No,No,No,No
 Tony Hawk's Pro Skater 3,SLES-50435,No,No,No,No
+Tony Hawk's Pro Skater 3 (Platinum),SLES-50435-P,No,No,No,No
 Tony Hawk's Pro Skater 4,SLES-51130,No,No,No,No
+Tony Hawk's Pro Skater 4 (Platinum),SLES-51130-P,No,No,No,No
 Tony Hawk's Project 8,SLES-54389,No,No,No,No
 Tony Hawk's Proving Ground,SLES-54963,No,No,No,No
 Tony Hawk's Underground,SLES-51848,No,No,No,No
+Tony Hawk's Underground (Platinum),SLES-51848-P,No,No,No,No
 Tony Hawk's Underground 2,SLES-52621,No,No,No,No
+Tony Hawk's Underground 2 (Platinum),SLES-52621-P,No,No,No,No
 Tony Hawk’s Downhill Jam,SLES-54714,No,No,No,No
 Top Angler: Real Bass Fishing,SLES-50861,No,No,No,No
 Top Gun,SLES-54664,No,No,No,No
 Top Gun: Combat Zones,SLES-50568,No,No,No,No
+Top Gun: Combat Zones (Platinum),SLES-50568-P,No,No,No,No
 Top Spin,SLES-53175,No,No,No,No
 Top Trumps: Doctor Who,SLES-55125,No,No,No,No
 Torino 2006,SLES-53901,No,No,No,No
@@ -1513,6 +1684,7 @@ Total Immersion Racing,SLES-51128,No,No,No,No
 Total Overdose,SLES-53492,No,No,No,No
 Totally Spies! Totally Party,SLES-54953,No,No,No,No
 Tourist Trophy,SCES-53372,No,No,No,No
+Tourist Trophy (Platinum),SCES-53372-P,No,No,No,No
 Toy Golf Extreme,SLES-55049,No,No,No,No
 Toy Story 3,SLES-55622,No,No,No,No
 Transformers,SLES-52388,No,No,No,No
@@ -1549,8 +1721,10 @@ Urban Freestyle Soccer,SLES-50849,No,No,No,No
 Urban Reign,SCES-53688,No,No,No,No
 V-Rally 3,SLES-50725,No,No,No,No
 V8 Supercars 3,SLES-53089,No,No,No,No
+V8 Supercars 3 (Platinum),SLES-53089-P,No,No,No,No
 V8 Supercars Australia 2,SLES-52639,No,No,No,No
 V8 Supercars Australia Race Driver,SLES-50767,No,No,No,No
+V8 Supercars Australia Race Driver (Platinum),SLES-50767-P,No,No,No,No
 Valken,SLES-53233,No,No,No,No
 Valkyrie Profile 2: Silmeria,SLES-54644,No,No,No,No
 Vampire Night,SCES-50411,No,No,No,No
@@ -1602,6 +1776,7 @@ World of Outlaws: Sprint Cars,SLES-51509,No,No,No,No
 World Poker Tour,SLES-53689,No,No,No,No
 World Racing,SLES-51387,No,No,No,No
 World Rally Championship,SCES-50139,No,No,No,No
+World Rally Championship (Platinum),SCES-50139-P,No,No,No,No
 World Series of Poker,SLES-53724,No,No,No,No
 World Series of Poker 2008,SLES-54961,No,No,No,No
 World Series of Poker: Tournament of Champions 2007 Edition,SLES-54448,No,No,No,No
@@ -1615,19 +1790,25 @@ Worms Forts: Under Siege,SLES-52342,No,No,No,No
 Wrath Unleashed,SLES-52101,No,No,No,No
 WRC 3: Official FIA World Rally Championship,SCES-51684,No,No,No,No
 WRC 4: Official FIA World Rally Championship,SCES-52389,No,No,No,No
+WRC 4: Official FIA World Rally Championship (Platinum),SCES-52389-P,No,No,No,No
 WRC II Extreme,SCES-50935,No,No,No,No
 WRC Rally Evolved,SCES-53247,No,No,No,No
+WRC Rally Evolved (Platinum),SCES-53247-P,No,No,No,No
 Wreckless: The Yakuza Missions,SLES-51202,No,No,No,No
 WWE All Stars,SLES-55648,No,No,No,No
 WWE Crush Hour,SLES-51600,No,No,No,No
 WWE: SmackDown vs. Raw 2007,SLES-54489,No,No,No,No
+WWE: SmackDown vs. Raw 2007 (Platinum),SLES-54489-P,No,No,No,No
 WWE: Smackdown vs. Raw 2008,SLES-54793,No,No,No,No
 WWE: SmackDown vs. Raw 2009,SLES-55250,No,No,No,No
 WWE: Smackdown vs. Raw 2010,SLES-55545,No,No,No,No
 WWE: Smackdown vs. Raw 2011,SLES-55635,No,No,No,No
 WWE: SmackDown! vs. Raw,SLES-52781,No,No,No,No
+WWE: SmackDown! vs. Raw (Platinum),SLES-52781-P,No,No,No,No
 WWE: SmackDown! vs. Raw 2006,SLES-53676,No,No,No,No
+WWE: SmackDown! vs. Raw 2006 (Platinum),SLES-53676-P,No,No,No,No
 WWF Smackdown! Just Bring it!,SLES-50477,No,No,No,No
+WWF Smackdown! Just Bring it! (Platinum),SLES-50477-P,No,No,No,No
 WWI: Aces of the Sky,SLES-54205,No,No,No,No
 WWII Battle Over The Pacific,SLES-54256,No,No,No,No
 WWII: Battle Over Europe,SLES-53653,No,No,No,No

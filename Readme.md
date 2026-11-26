@@ -79,4 +79,18 @@ See the README before getting started:
 
 `Covers/Scans/Cropped&Cleaned/README.md`
 
+### Level 3 - 2D Covers
 
+If you know your way around Photoshop, you're up! *Wait, didn't I already say that?* Anyway, pretty much the same as Level 2, just using the 2D art template in the Templates folder.
+
+See the README before getting started:
+
+`Covers/EMUReady/2D/README.md`
+
+### Level 4 - 3D Covers
+
+A little more tricky here. You're basically using the Blender model in the Templates folder to render an image with the cover wrapped around it. So, if you understand Blender *at least better than I do* and have a PC with the chops to render it, jump on in and have a go.
+
+See the README before getting started:
+
+`Covers/EMUReady/3D/README.md`

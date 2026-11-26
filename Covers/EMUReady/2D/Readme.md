@@ -7,7 +7,7 @@ I want to see beautiful faces here! Make sure the spines and backs are cut out.
 #### Tips:
 
 * Krita is free, and Photoshop is not.
-* You do not need to be the original uploader of the raw scan to make a C&C version of a game.
+You do not need to be the original uploader of anything else to make a 2D version of a game.
 
 #### Guidelines:
 

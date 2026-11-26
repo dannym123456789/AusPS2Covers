@@ -1,0 +1,30 @@
+### Level 4 - 3D Covers
+
+*Maybe Level 3 should be 3D covers...* Anyway, this is where most of my time has gone. We're using the 3D model to render a 3D version of the game case, one that looks all pretty-like.
+
+You will need to understand Blender to attempt this, but you can use the internet to learn, as I did!
+
+#### Tips:
+
+* Sorry, Blender is the only option here.
+* You do not need to be the original uploader of anything else to make a 3D version of a game.
+
+#### Guidelines:
+
+* Start by downloading the `3dBox.blend` 3D cover template from the `Tools/Templates` folder.
+* Download the C&C version of the game to be made into a 3D cover, or use the one you uploaded in Level 2.
+* Open the template and select the `Art` object in the Scene Collection list.
+* Select the Materials tab and the material for the object.
+* Under Surface, then Base Colour, click Open and find your C&C file.
+* You should now see the game art on the case.
+* Press `F12` to render.
+* In the new window, press the image button, then save the finished cover as a `GAMEID.PNG`.
+* Upload and commit to your fork.
+
+#### No-No's:
+
+* Uploading a 3D copy that's worse than what's already available. (Hard to do here.)
+* Not uploading a `.PNG`.
+* Messing with the lighting or model. (If you can make a better model or scene, do so first and commit a change to the model.)
+* Getting your knickers in a twist if someone uploads something better than yours.
+

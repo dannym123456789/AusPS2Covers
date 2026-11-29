@@ -27,7 +27,7 @@ This is the least technical level. All you need is a copy of the game you want t
 * Banding or scan lines in the scan.
 * Scans below 600 DPI.
 * Photos or automatic document feeder (ADF) scans.
-* Uploading a Special or Platinum Edition over a regular edition.
+* Uploading a Special or Platinum Edition as a regular edition.
 * Uploading raw scans to GitHub instead of Google Drive.
 
 #### A Bad Scan Example:

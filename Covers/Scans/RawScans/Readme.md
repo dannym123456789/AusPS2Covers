@@ -5,17 +5,21 @@ This is the least technical level. All you need is a copy of the game you want t
 #### Tips:
 
 * If you don't own a good scanner, Officeworks usually does scans for around 60c each if you take them to the service desk.
-* Both Officeworks and GitHub in the browser have a 25 MB upload limit. Bring a USB and have a look at the upload script in the Tools folder.
+* Officeworks has a 25 MB upload limit, so bring a USB.
 * If you're having trouble getting the cover to sit flat on the flatbed scanner, placing a sheet of A4 EVA foam on top can help flatten it out. (You can also purchase the foam at Officeworks.)
 
 #### Guidelines:
 
+* Because of GitHub's repo size limits, we will be uploading raw scans to Google Drive. *Ew! I know.*
 * Start by checking the games list to see if a scan has already been uploaded.
 * Take your game cover out of the case.
-* Scan the entire cover, including the front, back and spine, on a flatbed scanner at 600 DPI using A4 size and a high-quality scanner.
-* Save it named with the games Game id found in the spine of the game *if it's a special edition or platinum edition pop a '-S' or '-P' at the end*
-* Upload it using the upload script provided in the Tools folder (there's a README in there too).
-* If you're finished here, open the `GamesList.csv` spreadsheet and mark the Raw Scans entry for your game as `Yes`.
+* Scan the entire cover, including the front, back and spine, on a flatbed scanner at 600 DPI, using A4 size and a high-quality scanner.
+* Save it using the game's ID found on the spine of the game. *If it's a Special Edition or Platinum Edition, add `-S` or `-P` to the end.*
+* Upload it using the Google Form linked below, making sure to fill in all the details.
+* **[Link]**
+* Once uploaded, copy the link and open the link file template in the Templates folder. Fill in everything except the link itself.
+* Change the link file's name to the game's ID, e.g. `SLES-55380.md`, and place it in the `RawScans` folder.
+* If you're finished here, open the `GamesList.csv` spreadsheet, mark the Raw Scans entry for your game as `Yes`, and make a pull request.
 
 #### No-No's:
 
@@ -23,4 +27,5 @@ This is the least technical level. All you need is a copy of the game you want t
 * Banding or scan lines in the scan.
 * Scans below 600 DPI.
 * Photos or automatic document feeder (ADF) scans.
-* uploading over a regular edition with a special or platinum edition
+* Uploading a Special or Platinum Edition over a regular edition.
+* Uploading raw scans to GitHub instead of Google Drive.

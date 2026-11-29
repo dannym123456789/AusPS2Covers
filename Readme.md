@@ -1,3 +1,5 @@
+<img src="ProjectResouses/Logo_with_text.png">
+
 # Hello and welcome to the AUS PlayStation 2 Cover Project!
 
 

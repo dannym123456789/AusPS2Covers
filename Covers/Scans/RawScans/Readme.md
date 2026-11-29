@@ -16,7 +16,7 @@ This is the least technical level. All you need is a copy of the game you want t
 * Scan the entire cover, including the front, back and spine, on a flatbed scanner at 600 DPI, using A4 size and a high-quality scanner.
 * Save it using the game's ID found on the spine of the game. *If it's a Special Edition or Platinum Edition, add `-S` or `-P` to the end.*
 * Upload it using the Google Form linked below, making sure to fill in all the details.
-* **[Link]**
+* **[Link to Google From](https://docs.google.com/forms/d/e/1FAIpQLSdbgwnUnmyfr4ZMWEaYIdKIVrLXTN9BH-gxFq5abCxsxrOe1Q/viewform?usp=publish-editor)**
 * Once uploaded, copy the link and open the link file template in the Templates folder. Fill in everything except the link itself.
 * Change the link file's name to the game's ID, e.g. `SLES-55380.md`, and place it in the `RawScans` folder.
 * If you're finished here, open the `GamesList.csv` spreadsheet, mark the Raw Scans entry for your game as `Yes`, and make a pull request.

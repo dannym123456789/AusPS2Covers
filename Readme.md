@@ -9,6 +9,8 @@ This is where you come in. Below, you'll see a list of contribution levels. If y
 
 I'll be starting off with around 50 games, some of which you may already have. And as a community, no, as a country, we can work together to build the PS2 cover repository we deserve!
 
+*AI Disclosure: AI was used as part of this project for learning, asset editing (never on PS2 covers), and all coding.*
+
 ## PCSX2
 
 Let's start with this, as I'm sure you're all looking to use this repo, not just contribute to it. *Well, maybe I am.*

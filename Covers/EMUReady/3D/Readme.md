@@ -19,7 +19,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 * You should now see the game art on the case.
 * Here you can change the case cloure to by selecting the `Box` object, and changing its material to one of the four other pre-made materials (Blue, Gray, Balck, and White)
 * Press `F12` to render. We are going for a 1080p equivalent for 2d & 3d covers.
-* In the new window, press the image button, then save the finished cover as a `GAMEID.PNG`.
+* In the new window, press the image button, then save the finished cover as a `GAMEID.png`.
 * Upload and commit to your fork.
 
 #### No-No's:

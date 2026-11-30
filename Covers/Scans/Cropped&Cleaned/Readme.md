@@ -15,8 +15,9 @@ This is for the Photoshop nerds out there; the aim here is to have a display cop
 * Move and rotate the scan to fit just the cover within the canvas.
 * You can now use your Photoshop skills to touch up the artwork as much as you like to make it look great!
 * Remove any blemishes, adjust colours, and generally clean up the artwork. The goal is to get it as close to factory condition as possible.
-* Once you're done, export the finished cover as a `GAMEID.PNG`. We are exporting at 2160p, 2x the size of 1080p; this will be relevant later.
-* The file size should be small enough that you won't need an upload script, but there's one in the `Scripts` folder specifically for C&Cs if you need it.
+* Once you're done, export the finished cover as a `GAMEID.png`. We are exporting at 2160p, 2x the size of 1080p; this will be relevant later.
+* Upload to the `Cropped&Cleaned` folder in your fork, and mark the C&C entry for that game in the `GamesList.csv` as `Yes`.
+* If you're finished here, go ahead and submit a pull request.
 
 #### No-No's:
 

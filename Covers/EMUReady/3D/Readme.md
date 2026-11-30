@@ -26,7 +26,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 #### No-No's:
 
 * Uploading a 3D copy that's worse than what's already available. (Hard to do here.)
-* Not uploading a `.PNG`.
+* Not uploading a `.png`.
 * Messing with the lighting or model. (If you can make a better model or scene, do so first and commit a change to the model.)
 * Getting your knickers in a twist if someone uploads something better than yours.
 * uploading a game art with the wrong colour box, e.g. blue box platinum game

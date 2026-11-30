@@ -22,6 +22,6 @@ This is for the Photoshop nerds out there; the aim here is to have a display cop
 #### No-No's:
 
 * Uploading a C&C copy that's worse than what's already available.
-* Not uploading a `.PNG`.
+* Not uploading a `.png`.
 * Changing the canvas size (this will break things in other levels).
 * Getting butt-hurt if someone uploads something better than yours.

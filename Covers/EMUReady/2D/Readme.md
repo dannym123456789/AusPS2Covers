@@ -22,6 +22,6 @@ I want to see beautiful faces here! Make sure the spines and backs are cut out.
 #### No-No's:
 
 * Uploading a 2D copy that's worse than what's already available.
-* Not uploading a `.JPG`.
+* Not uploading a `.jpg`.
 * Changing the canvas size or stretching the image (going over the edges of the canvas to make it fit is allowed within reason).
 * Getting your nose out of joint if someone uploads something better than yours.

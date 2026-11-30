@@ -18,7 +18,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Under Surface, then Base Colour, click Open and find your C&C file.
 * You should now see the game art on the case.
 * Here you can change the case cloure to by selecting the `Box` object, and changing its material to one of the four other pre-made materials (Blue, Gray, Balck, and White)
-* Press `F12` to render.
+* Press `F12` to render. We are going for a 1080p equivalent for 2d & 3d covers.
 * In the new window, press the image button, then save the finished cover as a `GAMEID.PNG`.
 * Upload and commit to your fork.
 

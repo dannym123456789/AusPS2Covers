@@ -33,7 +33,7 @@ When adding a special edition, you must use the game ID with `-P` for Platinum e
 
 ## Remember!
 
-- Do not upload only a 2D or 3D cover and mark it as "Yes". All 2D and 3D covers must have both a raw scan and a cleaned and cropped version uploaded first. Otherwise, your pull request will be refused.
+- Do not upload only a 2D or 3D cover and mark it as "Yes". All 2D and 3D covers must have both a raw scan and a Cropped & Cleaned version uploaded first. Otherwise, your pull request will be refused.
 
 - Never update an entry without uploading its accompanying files, unless you're simply fixing a missing entry.
 

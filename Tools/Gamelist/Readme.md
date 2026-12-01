@@ -6,21 +6,21 @@ The best way to edit the games list is to download it and open it in whichever s
 
 ## So how do I use it?
 
-You'll notice all the "No"s in the list. Once you've uploaded a version of a cover, whether it's a raw scan, a cleaned and cropped scan, or any other version, you can change the corresponding "No" to a "Yes", depending on what you've uploaded.
+You'll notice all the "No"s in the list. Once you've uploaded a version of a cover, whether it's a Raw scan, a Cropped & Cleaned scan, or any other version, you can change the corresponding "No" to a "Yes", depending on what you've uploaded.
 
-For example, I've uploaded all four files for SLES-55380 (Sonic Unleashed): Raw Scan, Cleaned and Cropped, 2D, and 3D.
+For example, I've uploaded all four files for SLES-55380 (Sonic Unleashed): Raw Scan, Cropped&Cleaned, 2D, and 3D.
 
 I then use Ctrl+F to find the game ID in the list and change every corresponding column to "Yes".
 
 This goes from:
 
-| Name | Game ID | Raw Scans | Cleaned and Cropped | 2D | 3D |
+| Name | Game ID | Raw Scans | Cropped&Cleaned | 2D | 3D |
 | ---- | ------- | --------- | ------------------- | -- | -- |
 | Sonic Unleashed | SLES-55380 | No | No | No | No |
 
 To this:
 
-| Name | Game ID | Raw Scans | Cleaned and Cropped | 2D | 3D |
+| Name | Game ID | Raw Scans | Cropped&Cleaned | 2D | 3D |
 | ---- | ------- | --------- | ------------------- | -- | -- |
 | Sonic Unleashed | SLES-55380 | Yes | Yes | Yes | Yes |
 

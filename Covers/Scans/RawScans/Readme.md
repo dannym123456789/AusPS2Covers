@@ -1,7 +1,7 @@
 ### Level 1 - Raw Scans
 
-This is the least technical level. All you need is a copy of the game you want to see in PCSX2 and a 600 DPI scan of its cover.
-**[Here's the link to the Public Raw scan folder](https://drive.google.com/drive/folders/1JCZh1haXrsBTnGSfFd3ozWFJoCuDFvtn?usp=sharing)**
+This is the least technical level. All you need is a copy of the game you want to see in PCSX2 and a 600 DPI scan of its cover.  
+**[Here's the link to the Public Raw scan folder](https://drive.google.com/drive/folders/1JCZh1haXrsBTnGSfFd3ozWFJoCuDFvtn?usp=sharing)**  
 #### Tips:
 
 * If you don't own a good scanner, Officeworks usually does scans for around 60c each if you take them to the service desk.

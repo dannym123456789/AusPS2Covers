@@ -11,7 +11,7 @@ This is where you come in. Below, you'll see a list of contribution levels. If y
 
 I'll be starting off with around 50 games, some of which you may already have. And as a community, no, as a country, we can work together to build the PS2 cover repository we deserve!
 
-*AI Disclosure: AI was used as part of this project for learning, asset editing (never on PS2 covers), Spelling and grammar checking, and all coding.*
+*AI Disclosure: AI was used as part of this project for learning, asset editing (never on PS2 covers), spelling and grammar checking, and all coding.*
 
 ## PCSX2
 
@@ -21,11 +21,11 @@ In PCSX2, go to the top menu and click **Tools**, then **Cover Art Downloader**.
 
 Once it opens, copy the link for your preferred style of art from below and paste it into the text box provided in the Cover Art Downloader.
 
-If you have games from other countries that are *legally acquired imports*, you can also add the URL from the Xlenore/PS2-Covers project on the second line of the same text box.
+If you have games from other countries that are *legally acquired imports*, you can also add the URL from the [Xlenore/PS2-Covers](https://github.com/xlenore/ps2-covers) project on the second line of the same text box.
 
 Once you've added your links, click **Start**.
 
-PCSX2 will download all available cover art for your games from this repo. *and all the art form your legally acquired imports if you added the second link*
+PCSX2 will download all available cover art for your games from this repo. *and all the art from your legally acquired imports if you added the second link*
 
 
 ### 2D
@@ -71,9 +71,9 @@ Why is it required? Because this is a community project where everyone should be
 
 See the README before scanning and uploading:
 
-`Covers/Scans/RawScans/README.md`
+[Covers/Scans/RawScans/Readme.md](https://github.com/dannym123456789/AusPS2Covers/blob/main/Covers/Scans/RawScans/Readme.md)
 
-### Level 2 - Cleaned and Cropped (C&C)
+### Level 2 - Cropped&Cleaned (C&C)
 
 If you know your way around Photoshop, you're up! Use the provided templates to crop a scan and edit to your heart's content. You can even remake an existing C&C if you think you can do a better job!
 
@@ -81,7 +81,7 @@ Just like Level 1, this step is required before any artwork can move on to Level
 
 See the README before getting started:
 
-`Covers/Scans/Cropped&Cleaned/README.md`
+[Covers/Scans/Cropped&Cleaned/Readme.md](https://github.com/dannym123456789/AusPS2Covers/blob/main/Covers/Scans/Cropped%26Cleaned/Readme.md)
 
 ### Level 3 - 2D Covers
 
@@ -89,7 +89,7 @@ If you know your way around Photoshop, you're up! *Wait, didn't I already say th
 
 See the README before getting started:
 
-`Covers/EMUReady/2D/README.md`
+[Covers/EMUReady/2D/Readme.md](https://github.com/dannym123456789/AusPS2Covers/blob/main/Covers/EMUReady/2D/Readme.md)
 
 ### Level 4 - 3D Covers
 
@@ -97,4 +97,4 @@ A little more tricky here. You're basically using the Blender model in the Templ
 
 See the README before getting started:
 
-`Covers/EMUReady/3D/README.md`
+[Covers/EMUReady/3D/Readme.md](https://github.com/dannym123456789/AusPS2Covers/blob/main/Covers/EMUReady/3D/Readme.md)

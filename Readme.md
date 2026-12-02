@@ -25,7 +25,7 @@ If you have games from other countries that are *legally acquired imports*, you 
 
 Once you've added your links, click **Start**.
 
-PCSX2 will download all available cover art for your games from this repo. *and all the art from your legally acquired imports if you added the second link*
+PCSX2 will download all available cover art for your games from this repo. *And all the art from your legally acquired imports if you added the second link*
 
 
 ### 2D

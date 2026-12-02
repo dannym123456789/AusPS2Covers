@@ -25,3 +25,6 @@ This is for the Photoshop nerds out there; the aim here is to have a display cop
 * Not uploading a `.png`.
 * Changing the canvas size (this will break things in other levels).
 * Getting butt-hurt if someone uploads something better than yours.
+
+#### Cleaned Vs Raw:*Anyone else getting WWE Vibes?*
+![Cleaned Vs Raw](../../../ProjectResouses/C&Cwipe.gif)

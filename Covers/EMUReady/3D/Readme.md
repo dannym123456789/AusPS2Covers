@@ -31,3 +31,6 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Getting your knickers in a twist if someone uploads something better than yours.
 * uploading a game art with the wrong colour box, e.g. blue box platinum game
 
+#### C&C to 3D in PCSX2
+![Cleaned Vs Raw](../../../ProjectResouses/To3D.gif)
+

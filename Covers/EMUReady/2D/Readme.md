@@ -25,3 +25,6 @@ I want to see beautiful faces here! Make sure the spines and backs are cut out.
 * Not uploading a `.jpg`.
 * Changing the canvas size or stretching the image (going over the edges of the canvas to make it fit is allowed within reason).
 * Getting your nose out of joint if someone uploads something better than yours.
+
+#### C&C to 2D in PCSX2
+![Cleaned Vs Raw](../../../ProjectResouses/To2D.gif)

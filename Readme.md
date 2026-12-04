@@ -1,6 +1,6 @@
 <img src="ProjectResouses/Logo_with_text.png">
 
-# Hello and welcome to the AUS PlayStation 2 Cover Project!
+# Hello and welcome to the Australian PS2 Cover Project!
 
 
 Over the 15 years I've been messing around with the PS2, I've noticed that we Australians have been missing out. Now it's time to change that, because we deserve the cover art we remember, in high quality!

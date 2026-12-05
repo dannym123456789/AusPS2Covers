@@ -9,7 +9,7 @@ The ultimate goal is to build a complete library of Australian and New Zealand P
 
 This is where you come in. Below, you'll see a list of contribution levels. If you have an Australian copy of a game and would like to see it in your PCSX2 library, now's your time to shine. Just choose the contribution level that best suits your skills and follow the instructions.
 
-I'll be starting off with around 50 games, some of which you may already have. And as a community, no, as a country, we can work together to build the PS2 cover repository we deserve!
+I'll be starting off with around 50 games, some of which you may already have, and I'll be adding them over the next few months. And as a community, no, as a country, we can work together to build the PS2 cover repository we deserve!
 
 ## PCSX2
 

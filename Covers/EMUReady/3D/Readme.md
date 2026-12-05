@@ -11,7 +11,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 
 #### Guidelines:
 
-* Start by downloading the `3dBox.blend` 3D cover template from the `Tools/Templates` folder.
+* Start by downloading the `3dBox.blend` 3D cover template from the `Tools/Templates` folder or find it in the ToolBox.zip.
 * Download the C&C version of the game to be made into a 3D cover, or use the one you uploaded in Level 2.
 * Open the template and select the `Art` object in the Scene Collection list.
 * Select the Materials tab and the material for the object.

@@ -27,4 +27,4 @@ I want to see beautiful faces here! Make sure the spines and backs are cut out.
 * Getting your nose out of joint if someone uploads something better than yours.
 
 #### C&C to 2D in PCSX2
-![Cleaned Vs Raw](../../../ProjectResouses/To2D.gif)
+![Cleaned Vs Raw](../../../ProjectResources/To2D.gif)

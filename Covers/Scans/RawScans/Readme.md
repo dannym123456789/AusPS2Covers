@@ -4,7 +4,7 @@ This is the least technical level. All you need is a copy of the game you want t
 **[Here's the link to the Public Raw scan folder](https://drive.google.com/drive/folders/1JCZh1haXrsBTnGSfFd3ozWFJoCuDFvtn?usp=sharing)**  
 #### Tips:
 
-* If you don't own a good scanner, Officeworks usually does scans for around 60c each if you take them to the service desk.
+* If you don't own a good scanner, Officeworks usually does scans for around 60c each if you take them to the service desk. Their scanners are dirty tho, so it will be more work in the C&C stage.
 * Officeworks has a 25 MB upload limit, so bring a USB.
 * If you're having trouble getting the cover to sit flat on the flatbed scanner, placing a sheet of A4 EVA foam on top can help flatten it out. (You can also purchase the foam at Officeworks.)
 

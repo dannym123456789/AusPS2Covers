@@ -9,7 +9,7 @@ This is for the Photoshop nerds out there; the aim here is to have a display cop
 
 #### Guidelines:
 
-* Start by downloading the `.kra` or `.psd` templates from the `Tools/Templates` folder.
+* Start by downloading the `.kra` or `.psd` templates from the `Tools/Templates` folder or find it in the ToolBox.zip.
 * Download the raw scan you're making a C&C version of, or use the one you uploaded in Level 1.
 * Open the template and copy the raw scan into it without resizing the canvas.
 * Move and rotate the scan to fit just the cover within the canvas.

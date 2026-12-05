@@ -55,6 +55,7 @@ This is the most basic thing you need to do. It's how GitHub works!
 * Above the About section at the top of the page, press the **Fork** button.
 * On the next page, leave everything at its default settings and press **Create fork**.
 * You now have your own version of the repo!
+* At this point, if you prefer, you can download `ToolBox.zip` from the Releases section. It contains everything you need for each contribution level, all bundled together in one nice, neat package!
 * Make your additions using the guides below.
 * Once you're finished, click the **Contribute** button and open a pull request.
 * Add a title and description, then press **Create pull request**.

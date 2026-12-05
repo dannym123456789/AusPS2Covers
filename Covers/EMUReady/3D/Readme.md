@@ -32,5 +32,5 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Uploading game art with the wrong colour box, e.g. blue box for a platinum game
 
 #### C&C to 3D in PCSX2
-![Cleaned Vs Raw](../../../ProjectResouses/To3D.gif)
+![Cleaned Vs Raw](../../../ProjectResources/To3D.gif)
 

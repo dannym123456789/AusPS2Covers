@@ -17,7 +17,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Select the Materials tab and the material for the object.
 * Under Surface, then Base Colour, click Open and find your C&C file.
 * You should now see the game art on the case.
-* Here you can change the case colour by selecting the `Box` object, and changing its material to one of the four other pre-made materials (Blue, Gray, Black, and White)
+* Here you can change the case colour by selecting the `Box` object, and changing its material to one of the four other pre-made materials (Blue, Grey, Black, and White)
 * Press `F12` to render. We are going for a 1080p equivalent for 2d & 3d covers.
 * In the new window, press the image button, then save the finished cover as a `GAMEID.png`.
 * Upload to the `3D` folder in your fork, and mark the 3D entry for that game in the `GamesList.csv` as `Yes`.
@@ -29,7 +29,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Not uploading a `.png`.
 * Messing with the lighting or model. (If you can make a better model or scene, do so first and commit a change to the model.)
 * Getting your knickers in a twist if someone uploads something better than yours.
-* uploading a game art with the wrong colour box, e.g. blue box platinum game
+* Uploading game art with the wrong colour box, e.g. blue box for a platinum game
 
 #### C&C to 3D in PCSX2
 ![Cleaned Vs Raw](../../../ProjectResouses/To3D.gif)

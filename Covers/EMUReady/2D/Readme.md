@@ -11,7 +11,7 @@ I want to see beautiful faces here! Make sure the spines and backs are cut out.
 
 #### Guidelines:
 
-* Start by downloading the `.kra` or `.psd` 2D cover templates from the `Tools/Templates` folder or find them in the ToolBox.zip.
+* Start by downloading the `.kra` or `.psd` 2D cover templates from the `Tools/Templates` folder or find it in the ToolBox.zip.
 * Download the C&C version of the game to be made into a 2D cover, or use the one you uploaded in Level 2.
 * Open the template and copy the C&C into it without resizing the canvas. We are going for a 1080p equivalent for 2d & 3d covers.
 * Resize and move the C&C image so the top, bottom, and right sides line up with the top, bottom, and right sides of the canvas.

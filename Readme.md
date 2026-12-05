@@ -97,3 +97,44 @@ A little more tricky here. You're basically using the Blender model in the Templ
 See the README before getting started:
 
 [Covers/EMUReady/3D/Readme.md](https://github.com/dannym123456789/AusPS2Covers/blob/main/Covers/EMUReady/3D/Readme.md)
+
+## Stretch Goals!
+*No, it's not a money thing.*
+
+I've got some big ideas, but not a lot of time to implement them all. So, before I go ahead and sink a bunch of time into setting them up, I want to gauge interest first.
+
+#### 1. The Downloader
+
+A super simple idea, but a big one to implement. I want to make (I mean, tell the AI to make) a web-based downloader for the covers.
+
+It would allow you to upload your `gamelist.cache` file from PCSX2 and give you a list of all your games. From there, you could select which version of the cover art you'd like to download, such as Platinum, Special Editions, etc.
+
+It would then bundle everything into a single ZIP file, ready for you to drop into your PCSX2 Covers folder, or the equivalent folder for PS2 emulation on your Xbox, Steam Deck, PS5, etc.
+
+#### 2. Self-Hosting
+
+Okay, this one is a little bit of a money thing, BUT I'M NOT ASKING FOR ANY!
+
+Again, I don't want to go ahead and spend a bunch of money if no one is interested. But if this project doesn't flop, I'd love to move from Google Drive hosting for our Raw Scans to our own web server and website that everyone can access.
+
+This would also give us the option of having our own custom links in PCSX2 and help avoid any link issues that might come up in the future with Google Drive.
+
+## Credits!
+Now, I know a lot of things, but not everything, so here's a list of all the people and places that have helped me along the way.
+* [xlenore - Inspiration for the project](https://github.com/xlenore/ps2-covers)
+* [PSX Data Center](https://psxdatacenter.com/psx2/plist2.html)
+* [PCSX2 Wiki](https://wiki.pcsx2.net/)
+* [SuperRetro](https://superretro.com.au/)
+* [Chromagi](https://chromagi.com/sony/ps2/)
+* A bunch of random eBay people
+* And *cough cough* the AIs [GPT](https://chatgpt.com/) & [Claude AI](https://claude.ai/)
+
+## FAQ
+
+<details>
+<summary>Where are all the frequently asked questions?</summary>
+
+Well, no one's asked me any questions yet!
+
+</details>
+

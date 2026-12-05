@@ -1,6 +1,6 @@
 ### Level 2 - Cropped & Cleaned (C&C)
 
-This is for the Photoshop nerds out there; the aim here is to have a display copy of the full cover ready to be used in making the 2D and 3D variants
+This is for the Photoshop nerds out there. The aim here is to have a display copy of the full cover ready to be used in making the 2D and 3D variants.
 
 #### Tips:
 

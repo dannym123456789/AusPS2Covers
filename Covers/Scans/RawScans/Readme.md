@@ -32,4 +32,4 @@ This is the least technical level. All you need is a copy of the game you want t
 * Uploading raw scans to GitHub instead of Google Drive.
 
 #### A Bad Scan Example:
-![Raw PS2 Cover Scan](../../../ProjectResouses/Badscan.jpg)
+![Raw PS2 Cover Scan](../../../ProjectResources/Badscan.jpg)

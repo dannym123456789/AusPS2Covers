@@ -14,7 +14,7 @@ You will need to understand Blender to attempt this, but you can use the interne
 * Start by downloading the `3dBox.blend` 3D cover template from the `Tools/Templates` folder or find it in the ToolBox.zip.
 * Download the C&C version of the game to be made into a 3D cover, or use the one you uploaded in Level 2.
 * Open the template and select the `Art` object in the Scene Collection list.
-* Select the Materials tab and the material for the object.
+* Select the Material Properties tab and the material for the object.
 * Under Surface, then Base Color, click Open and find your C&C file.
 * You should now see the game art on the case.
 * Here you can change the case colour by selecting the `Box` object, and changing its material to one of the four other pre-made materials (Blue, Grey, Black, and White)

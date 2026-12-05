@@ -27,4 +27,4 @@ This is for the Photoshop nerds out there; the aim here is to have a display cop
 * Getting butt-hurt if someone uploads something better than yours.
 
 #### Cleaned Vs Raw:*Anyone else getting WWE Vibes?*
-![Cleaned Vs Raw](../../../ProjectResouses/C&Cwipe.gif)
+![Cleaned Vs Raw](../../../ProjectResources/C&Cwipe.gif)

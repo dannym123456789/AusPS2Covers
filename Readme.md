@@ -1,4 +1,4 @@
-<img src="ProjectResouses/Logo_with_text.png">
+<img src="ProjectResources/Logo_with_text.png">
 
 # Hello and welcome to the Australian PS2 Cover Project!
 

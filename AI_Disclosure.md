@@ -2,6 +2,8 @@
 
 Now, I don't like AI slop as much as the next guy, but I'm not perfect either. So, here is laid bare all the sloppiest parts of the project.
 
+I would be over the moon if anyone wanted to remake something that was created with AI. Just submit a pull request and I'll happily add you to the credits!
+
 ## Text
 
 All the text in this project was written by yours truly. However, I have dyslexia, and spelling can be a bit of a *bitch*. All the writing in the project has been checked by ChatGPT for spelling and grammar.

@@ -12,3 +12,5 @@ Full names will not be included in the public cover files or intentionally publi
 GitHub usernames will not be deliberately published to public Google Drive. They will only be used internally to identify which user submitted a cover.
 
 Personal information will only be retained where legally required, such as in the event that illegal content is submitted.
+
+If you would like your data removed, please contact me by email at ausps2covers@gmail.com or contact Google directly.

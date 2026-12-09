@@ -615,7 +615,7 @@ Gradius III & IV,SLES-50038,No,No,No,No
 Gradius V,SLES-52095,No,No,No,No
 Gran Turismo 3: A-Spec,SCES-50294,No,No,No,No
 Gran Turismo 3: A-Spec (Platinum),SCES-50294-P,No,No,No,No
-Gran Turismo 4,SCES-51719,Yes,No,No,No
+Gran Turismo 4,SCES-51719,Yes,Yes,Yes,Yes
 Gran Turismo 4 (Platinum),SCES-51719-P,No,No,No,No
 Gran Turismo 4 Prologue,SCES-52438,No,No,No,No
 Gran Turismo Concept 2002 Tokyo-Geneva,SCES-50858,No,No,No,No
@@ -1837,3 +1837,4 @@ Zombie Virus,SLES-54462,No,No,No,No
 Zone of the Enders,SLES-50111,No,No,No,No
 Zone of the Enders: The 2nd Runner,SLES-51113,No,No,No,No
 Zoo Puzzle,SLES-52533,No,No,No,No
+

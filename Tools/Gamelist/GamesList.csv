@@ -616,7 +616,7 @@ Gradius V,SLES-52095,No,No,No,No
 Gran Turismo 3: A-Spec,SCES-50294,No,No,No,No
 Gran Turismo 3: A-Spec (Platinum),SCES-50294-P,No,No,No,No
 Gran Turismo 4,SCES-51719,Yes,Yes,Yes,Yes
-Gran Turismo 4 (Platinum),SCES-51719-P,No,No,No,No
+Gran Turismo 4 (Platinum),SCES-51719-P,Yes,No,No,No
 Gran Turismo 4 Prologue,SCES-52438,No,No,No,No
 Gran Turismo Concept 2002 Tokyo-Geneva,SCES-50858,No,No,No,No
 Gran Turismo Concept 2002 Tokyo-Geneva (Platinum),SCES-50858-P,No,No,No,No
@@ -624,7 +624,7 @@ Grand Prix Challenge,SLES-51296,No,No,No,No
 Grand Theft Auto Double Pack,SLES-51061-S,No,No,No,No
 Grand Theft Auto III,SLES-50330,No,No,No,No
 Grand Theft Auto III (Platinum),SLES-50330-P,No,No,No,No
-Grand Theft Auto: Liberty City Stories,SLES-54135,No,No,No,No
+Grand Theft Auto: Liberty City Stories,SLES-54135,Yes,No,No,No
 Grand Theft Auto: Liberty City Stories (Platinum),SLES-54135-P,No,No,No,No
 Grand Theft Auto: San Andreas,SLES-52541,No,No,No,No
 Grand Theft Auto: San Andreas (Platinum),SLES-52541-P,No,No,No,No
@@ -944,7 +944,7 @@ Mortal Kombat Armageddon,SLES-54156,No,No,No,No
 Mortal Kombat Deception,SLES-52705,No,No,No,No
 Mortal Kombat: Deadly Alliance,SLES-50717,No,No,No,No
 Mortal Kombat: Deadly Alliance (Platinum),SLES-50717-P,No,No,No,No
-Mortal Kombat: Shaolin Monks,SLES-53524,No,No,No,No
+Mortal Kombat: Shaolin Monks,SLES-53524,Yes,No,No,No
 Motocross Mania 3,SLES-53092,No,No,No,No
 MotoGP,SCES-50034,No,No,No,No
 MotoGP (Platinum),SCES-50034-P,No,No,No,No
@@ -1170,7 +1170,7 @@ Ratchet & Clank 2: Locked And Loaded,SCES-51607,No,No,No,No
 Ratchet & Clank 2: Locked And Loaded (Platinum),SCES-51607-P,No,No,No,No
 Ratchet & Clank 3: Up Your Arsenal,SCES-52456,No,No,No,No
 Ratchet & Clank 3: Up Your Arsenal (Platinum),SCES-52456-P,No,No,No,No
-Ratchet & Clank: Size Matters,SCES-55019,No,No,No,No
+Ratchet & Clank: Size Matters,SCES-55019,Yes,No,No,No
 Ratchet: Gladiator,SCES-53285,No,No,No,No
 Ratchet: Gladiator (Platinum),SCES-53285-P,No,No,No,No
 Rayman 3: Hoodlum Havoc,SLES-51222,No,No,No,No
@@ -1392,11 +1392,11 @@ Speed Challenge: Jacques Villeneuve’s Racing Vision,SLES-51022,No,No,No,No
 Speed Racer: The Videogame,SLES-55075,No,No,No,No
 Speedboat GP,SLES-54074,No,No,No,No
 Sphinx and the Cursed Mummy,SLES-51831,No,No,No,No
-Spider-Man,SLES-50812,No,No,No,No
+Spider-Man,SLES-50812,Yes,No,No,No
 Spider-Man (Platinum),SLES-50812-P,No,No,No,No
 Spider-Man 2,SLES-52372,No,No,No,No
 Spider-Man 2 (Platinum),SLES-52372-P,No,No,No,No
-Spider-Man 3,SLES-54723,No,No,No,No
+Spider-Man 3,SLES-54723,Yes,No,No,No
 Spider-Man: Friend or Foe,SLES-54901,No,No,No,No
 Spider-Man: Web of Shadows - Amazing Allies Edition,SLES-55372,No,No,No,No
 SpinDrive: Ping Pong,SLES-52867,No,No,No,No
@@ -1579,7 +1579,7 @@ The Scorpion King: Rise of the Akkadian,SLES-50987,No,No,No,No
 The Seed,SLES-51715,No,No,No,No
 The Shield The Game,SLES-54720,No,No,No,No
 The Simpsons Game,SLES-54904,Yes,Yes,Yes,Yes
-The Simpsons Hit & Run,SLES-51897,No,No,No,No
+The Simpsons Hit & Run,SLES-51897,Yes,No,No,No
 The Simpsons Hit & Run (Platinum),SLES-51897-P,No,No,No,No
 The Simpsons Skateboarding,SLES-50754,No,No,No,No
 The Simpsons: Road Rage,SLES-50540,No,No,No,No

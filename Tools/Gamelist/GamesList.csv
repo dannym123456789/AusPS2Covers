@@ -140,7 +140,7 @@ Big Mutha Truckers 2 - Truck Me Harder,SLES-52980,No,No,No,No
 Biker Mice From Mars,SLES-54319,No,No,No,No
 Billy the Wizard: Rocket Broomstick Racing,SLES-53736,No,No,No,No
 Bionicle Heroes,SLES-54150,No,No,No,No
-Black,SLES-53886,Yes,Yes,Yes,Yes
+Black,SLES-54030,Yes,Yes,Yes,Yes
 Black (Platinum),SLES-53886-P,No,No,No,No
 Black Market Bowling,SLES-53317,No,No,No,No
 Blade II,SLES-51013,No,No,No,No
@@ -174,7 +174,7 @@ Brothers in Arms: Road To Hill 30 (Platinum),SLES-52888-P,No,No,No,No
 Brunswick Pro Bowling,SLES-54588,No,No,No,No
 Buffy the Vampire Slayer: Chaos Bleeds,SLES-51890,No,No,No,No
 Bujingai Swordmaster,SLES-52495,No,No,No,No
-Burnout,SLES-50445,No,No,No,No
+Burnout,SLES-50445,Yes,No,No,No
 Burnout (Platinum),SLES-50445-P,No,No,No,No
 Burnout 2: Point of Impact,SLES-51044,No,No,No,No
 Burnout 2: Point of Impact (Platinum),SLES-51044-P,No,No,No,No
@@ -944,7 +944,7 @@ Mortal Kombat Armageddon,SLES-54156,No,No,No,No
 Mortal Kombat Deception,SLES-52705,No,No,No,No
 Mortal Kombat: Deadly Alliance,SLES-50717,No,No,No,No
 Mortal Kombat: Deadly Alliance (Platinum),SLES-50717-P,No,No,No,No
-Mortal Kombat: Shaolin Monks,SLES-53524,Yes,No,No,No
+Mortal Kombat: Shaolin Monks,SLES-53524,No,No,No,No
 Motocross Mania 3,SLES-53092,No,No,No,No
 MotoGP,SCES-50034,No,No,No,No
 MotoGP (Platinum),SCES-50034-P,No,No,No,No
@@ -1392,7 +1392,7 @@ Speed Challenge: Jacques Villeneuve’s Racing Vision,SLES-51022,No,No,No,No
 Speed Racer: The Videogame,SLES-55075,No,No,No,No
 Speedboat GP,SLES-54074,No,No,No,No
 Sphinx and the Cursed Mummy,SLES-51831,No,No,No,No
-Spider-Man,SLES-50812,Yes,No,No,No
+Spider-Man,SLES-50812,Yes,Yes,Yes,Yes
 Spider-Man (Platinum),SLES-50812-P,No,No,No,No
 Spider-Man 2,SLES-52372,No,No,No,No
 Spider-Man 2 (Platinum),SLES-52372-P,No,No,No,No
@@ -1837,5 +1837,6 @@ Zombie Virus,SLES-54462,No,No,No,No
 Zone of the Enders,SLES-50111,No,No,No,No
 Zone of the Enders: The 2nd Runner,SLES-51113,No,No,No,No
 Zoo Puzzle,SLES-52533,No,No,No,No
+,,,,,
 ,,,,,
 

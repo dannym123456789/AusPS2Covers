@@ -7,6 +7,8 @@ This is the least technical level. All you need is a copy of the game you want t
 * If you don't own a good scanner, Officeworks usually does scans for around 60c (at the time of writing) each if you take them to the service desk. Their scanners are dirty tho, so it will be more work in the C&C stage.
 * Officeworks has a 25 MB upload limit, so bring a USB.
 * If you're having trouble getting the cover to sit flat on the flatbed scanner, placing a sheet of A4 EVA foam on top can help flatten it out. (You can also purchase the foam at Officeworks.)
+* Workable file types are JPG, AVIF or PNG.
+* Be careful: scanners are tricky things and may lie to you, saying the file type is PNG when it may actually be a JPG in disguise.
 
 #### Guidelines:
 

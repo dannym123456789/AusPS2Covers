@@ -32,7 +32,7 @@ Action Man A.T.O.M Alpha Teens on Machines,SLES-54617,No,No,No,No
 Activision Anthology,SLES-51313,No,No,No,No
 Aeon Flux,SLES-53956,No,No,No,No
 AFL Live 2003,SLES-51168,No,No,No,No
-AFL Live 2004,SLES-51826,No,No,No,No
+AFL Live 2004,SLES-51826,Yes,No,No,No
 AFL Live: Premiership Edition,SLES-52368,No,No,No,No
 AFL Premiership 2005,SCES-53449,No,No,No,No
 AFL Premiership 2006,SCES-54068,No,No,No,No
@@ -1661,7 +1661,7 @@ Tony Hawk's Pro Skater 3 (Platinum),SLES-50435-P,No,No,No,No
 Tony Hawk's Pro Skater 4,SLES-51130,No,No,No,No
 Tony Hawk's Pro Skater 4 (Platinum),SLES-51130-P,No,No,No,No
 Tony Hawk's Project 8,SLES-54389,No,No,No,No
-Tony Hawk's Proving Ground,SLES-54963,No,No,No,No
+Tony Hawk's Proving Ground,SLES-54963,Yes,No,No,No
 Tony Hawk's Underground,SLES-51848,No,No,No,No
 Tony Hawk's Underground (Platinum),SLES-51848-P,No,No,No,No
 Tony Hawk's Underground 2,SLES-52621,No,No,No,No
@@ -1837,6 +1837,7 @@ Zombie Virus,SLES-54462,No,No,No,No
 Zone of the Enders,SLES-50111,No,No,No,No
 Zone of the Enders: The 2nd Runner,SLES-51113,No,No,No,No
 Zoo Puzzle,SLES-52533,No,No,No,No
+,,,,,
 ,,,,,
 ,,,,,
 ,,,,,
